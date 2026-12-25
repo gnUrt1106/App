@@ -1,0 +1,171 @@
+package com.xuannguyen.cmtoppo.ui;
+
+import androidx.compose.animation.AnimatedContentScopeImpl;
+import androidx.compose.foundation.layout.Arrangement$SpacedAligned;
+import androidx.compose.foundation.layout.BoxKt;
+import androidx.compose.foundation.layout.FillElement;
+import androidx.compose.foundation.layout.OffsetKt;
+import androidx.compose.foundation.layout.PaddingValuesImpl;
+import androidx.compose.foundation.layout.SizeElement;
+import androidx.compose.foundation.layout.SizeKt;
+import androidx.compose.runtime.Composer;
+import androidx.compose.runtime.ComposerImpl;
+import androidx.compose.runtime.MutableState;
+import androidx.compose.runtime.ParcelableSnapshotMutableIntState;
+import androidx.compose.runtime.ParcelableSnapshotMutableLongState;
+import androidx.compose.runtime.Updater;
+import androidx.compose.runtime.internal.ComposableLambdaImpl;
+import androidx.compose.runtime.internal.PersistentCompositionLocalHashMap;
+import androidx.compose.ui.AbsoluteAlignment;
+import androidx.compose.ui.Alignment;
+import androidx.compose.ui.Modifier;
+import androidx.compose.ui.layout.MeasurePolicy;
+import androidx.compose.ui.node.ComposeUiNode;
+import androidx.compose.ui.node.LayoutNode$Companion$Constructor$1;
+import androidx.compose.ui.platform.TestTagKt;
+import java.lang.invoke.VarHandle;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function1;
+import kotlin.jvm.functions.Function3;
+import kotlin.jvm.functions.Function4;
+
+/* JADX INFO: compiled from: r8-map-id-bd68f3de17494783e19a7fc02ad20e5be58a6c781d4227cdb9555de6a539f13a */
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class WorkflowUiKt$$ExternalSyntheticLambda84 implements Function4 {
+    public /* synthetic */ WorkflowState f$0;
+    public /* synthetic */ boolean f$1;
+    public /* synthetic */ ElapsedTimerSlice f$10;
+    public /* synthetic */ Function1 f$11;
+    public /* synthetic */ RepairStepSlice f$12;
+    public /* synthetic */ boolean f$13;
+    public /* synthetic */ Function1 f$14;
+    public /* synthetic */ Function1 f$15;
+    public /* synthetic */ Function1 f$16;
+    public /* synthetic */ Cta f$17;
+    public /* synthetic */ DownloadStepSlice f$18;
+    public /* synthetic */ int f$19;
+    public /* synthetic */ boolean f$2;
+    public /* synthetic */ Function1 f$21;
+    public /* synthetic */ FlashStepSlice f$22;
+    public /* synthetic */ ChooseStepSlice f$23;
+    public /* synthetic */ Function1 f$24;
+    public /* synthetic */ boolean f$25;
+    public /* synthetic */ ComposableLambdaImpl f$27;
+    public /* synthetic */ ParcelableSnapshotMutableIntState f$28;
+    public /* synthetic */ MutableState f$29;
+    public /* synthetic */ boolean f$3;
+    public /* synthetic */ CustomerGoal f$4;
+    public /* synthetic */ Function1 f$5;
+    public /* synthetic */ Function3 f$6;
+    public /* synthetic */ MutableState f$7;
+    public /* synthetic */ ParcelableSnapshotMutableLongState f$8;
+    public /* synthetic */ Function1 f$9;
+
+    @Override // kotlin.jvm.functions.Function4
+    public final Object invoke(Object obj, Object obj2, Object obj3, Object obj4) {
+        Object obj5;
+        ComposerImpl composerImpl;
+        WorkflowState workflowState = this.f$0;
+        boolean z = this.f$1;
+        boolean z2 = this.f$2;
+        boolean z3 = this.f$3;
+        CustomerGoal customerGoal = this.f$4;
+        Function1 function1 = this.f$5;
+        Function3 function3 = this.f$6;
+        MutableState mutableState = this.f$7;
+        ParcelableSnapshotMutableLongState parcelableSnapshotMutableLongState = this.f$8;
+        Function1 function2 = this.f$9;
+        ElapsedTimerSlice elapsedTimerSlice = this.f$10;
+        Function1 function4 = this.f$11;
+        RepairStepSlice repairStepSlice = this.f$12;
+        boolean z4 = this.f$13;
+        Function1 function5 = this.f$14;
+        Function1 function6 = this.f$15;
+        Function1 function7 = this.f$16;
+        Cta cta = this.f$17;
+        DownloadStepSlice downloadStepSlice = this.f$18;
+        int i = this.f$19;
+        Function1 function8 = this.f$21;
+        FlashStepSlice flashStepSlice = this.f$22;
+        ChooseStepSlice chooseStepSlice = this.f$23;
+        Function1 function9 = this.f$24;
+        boolean z5 = this.f$25;
+        ComposableLambdaImpl composableLambdaImpl = this.f$27;
+        ParcelableSnapshotMutableIntState parcelableSnapshotMutableIntState = this.f$28;
+        MutableState mutableState2 = this.f$29;
+        Journey journey = (Journey) obj2;
+        Composer composer = (Composer) obj3;
+        int iIntValue = ((Integer) obj4).intValue();
+        ((AnimatedContentScopeImpl) obj).getClass();
+        journey.getClass();
+        boolean zShowReconnectGuide = WorkflowUiKt.showReconnectGuide(journey, workflowState);
+        FillElement fillElement = SizeKt.FillWholeMaxSize;
+        MeasurePolicy measurePolicyMaybeCachedBoxMeasurePolicy = BoxKt.maybeCachedBoxMeasurePolicy(Alignment.Companion.TopCenter, false);
+        ComposerImpl composerImpl2 = (ComposerImpl) composer;
+        int iHashCode = Long.hashCode(composerImpl2.compositeKeyHashCode);
+        PersistentCompositionLocalHashMap persistentCompositionLocalHashMapCurrentCompositionLocalScope = composerImpl2.currentCompositionLocalScope();
+        Modifier modifierMaterializeModifier = AbsoluteAlignment.materializeModifier(composer, fillElement);
+        ComposeUiNode.Companion.getClass();
+        LayoutNode$Companion$Constructor$1 layoutNode$Companion$Constructor$1 = ComposeUiNode.Companion.Constructor;
+        ComposerImpl composerImpl3 = (ComposerImpl) composer;
+        composerImpl3.startReusableNode();
+        if (composerImpl3.inserting) {
+            composerImpl3.createNode(layoutNode$Companion$Constructor$1);
+        } else {
+            composerImpl3.useNode();
+        }
+        Updater.m259setimpl(composer, measurePolicyMaybeCachedBoxMeasurePolicy, ComposeUiNode.Companion.SetMeasurePolicy);
+        Updater.m259setimpl(composer, persistentCompositionLocalHashMapCurrentCompositionLocalScope, ComposeUiNode.Companion.SetResolvedCompositionLocals);
+        Updater.m257initimpl(composer, Integer.valueOf(iHashCode), ComposeUiNode.Companion.SetCompositeKeyHash);
+        Updater.m258reconcileimpl(composer, ComposeUiNode.Companion.ApplyOnDeactivatedNodeAssertion);
+        Updater.m259setimpl(composer, modifierMaterializeModifier, ComposeUiNode.Companion.SetModifier);
+        Modifier modifierTestTag = TestTagKt.testTag(Modifier.Companion.$$INSTANCE.then(new SizeElement((1 & 1) != 0 ? Float.NaN : 48.0f, 0.0f, (1 & 2) != 0 ? Float.NaN : 640.0f, 0.0f, 10)).then(fillElement), "workflow_content");
+        PaddingValuesImpl paddingValuesImpl = new PaddingValuesImpl(16.0f, 8.0f, 16.0f, 16.0f);
+        Arrangement$SpacedAligned arrangement$SpacedAlignedM123spacedBy0680j_4 = OffsetKt.m123spacedBy0680j_4(12.0f);
+        boolean zChanged = ((((iIntValue & 112) ^ 48) > 32 && composerImpl3.changed(journey.ordinal())) || (iIntValue & 48) == 32) | composerImpl3.changed(z) | composerImpl3.changed(z2) | composerImpl3.changed(z3) | composerImpl3.changedInstance(workflowState) | composerImpl3.changed(customerGoal == null ? -1 : customerGoal.ordinal()) | composerImpl3.changed(function1) | composerImpl3.changed(zShowReconnectGuide) | composerImpl3.changed(function3) | composerImpl3.changed(mutableState) | composerImpl3.changed(parcelableSnapshotMutableLongState) | composerImpl3.changed(function2) | composerImpl3.changed(elapsedTimerSlice) | composerImpl3.changed(function4) | composerImpl3.changed(repairStepSlice) | composerImpl3.changed(z4) | composerImpl3.changed(function5) | composerImpl3.changed(function6) | composerImpl3.changed(function7) | composerImpl3.changed(cta) | composerImpl3.changed(downloadStepSlice) | composerImpl3.changed(i) | composerImpl3.changed(false) | composerImpl3.changed(function8) | composerImpl3.changed(flashStepSlice) | composerImpl3.changed(chooseStepSlice) | composerImpl3.changed(function9) | composerImpl3.changed(z5);
+        Object objRememberedValue = composerImpl3.rememberedValue();
+        if (zChanged || objRememberedValue == Composer.Companion.Empty) {
+            WorkflowUiKt$$ExternalSyntheticLambda149 workflowUiKt$$ExternalSyntheticLambda149 = new WorkflowUiKt$$ExternalSyntheticLambda149();
+            workflowUiKt$$ExternalSyntheticLambda149.f$0 = z;
+            workflowUiKt$$ExternalSyntheticLambda149.f$1 = journey;
+            workflowUiKt$$ExternalSyntheticLambda149.f$2 = workflowState;
+            workflowUiKt$$ExternalSyntheticLambda149.f$5 = zShowReconnectGuide;
+            workflowUiKt$$ExternalSyntheticLambda149.f$6 = elapsedTimerSlice;
+            workflowUiKt$$ExternalSyntheticLambda149.f$7 = flashStepSlice;
+            workflowUiKt$$ExternalSyntheticLambda149.f$8 = z2;
+            workflowUiKt$$ExternalSyntheticLambda149.f$9 = z3;
+            workflowUiKt$$ExternalSyntheticLambda149.f$10 = function1;
+            workflowUiKt$$ExternalSyntheticLambda149.f$11 = function3;
+            workflowUiKt$$ExternalSyntheticLambda149.f$12 = mutableState;
+            workflowUiKt$$ExternalSyntheticLambda149.f$13 = parcelableSnapshotMutableLongState;
+            workflowUiKt$$ExternalSyntheticLambda149.f$14 = function2;
+            workflowUiKt$$ExternalSyntheticLambda149.f$15 = function4;
+            workflowUiKt$$ExternalSyntheticLambda149.f$16 = repairStepSlice;
+            workflowUiKt$$ExternalSyntheticLambda149.f$17 = z4;
+            workflowUiKt$$ExternalSyntheticLambda149.f$18 = function5;
+            workflowUiKt$$ExternalSyntheticLambda149.f$19 = function6;
+            workflowUiKt$$ExternalSyntheticLambda149.f$20 = function7;
+            workflowUiKt$$ExternalSyntheticLambda149.f$21 = composableLambdaImpl;
+            workflowUiKt$$ExternalSyntheticLambda149.f$22 = cta;
+            workflowUiKt$$ExternalSyntheticLambda149.f$23 = downloadStepSlice;
+            workflowUiKt$$ExternalSyntheticLambda149.f$24 = i;
+            workflowUiKt$$ExternalSyntheticLambda149.f$26 = function8;
+            workflowUiKt$$ExternalSyntheticLambda149.f$27 = parcelableSnapshotMutableIntState;
+            workflowUiKt$$ExternalSyntheticLambda149.f$28 = mutableState2;
+            workflowUiKt$$ExternalSyntheticLambda149.f$29 = chooseStepSlice;
+            workflowUiKt$$ExternalSyntheticLambda149.f$30 = function9;
+            workflowUiKt$$ExternalSyntheticLambda149.f$31 = z5;
+            VarHandle.storeStoreFence();
+            ComposerImpl composerImpl4 = composerImpl3;
+            composerImpl4.updateRememberedValue(workflowUiKt$$ExternalSyntheticLambda149);
+            composerImpl = composerImpl4;
+            obj5 = workflowUiKt$$ExternalSyntheticLambda149;
+        } else {
+            composerImpl = composerImpl3;
+            obj5 = objRememberedValue;
+        }
+        androidx.compose.ui.geometry.SizeKt.LazyColumn(modifierTestTag, null, paddingValuesImpl, arrangement$SpacedAlignedM123spacedBy0680j_4, null, null, false, null, (Function1) obj5, composer, 24582);
+        composerImpl.end(true);
+        return Unit.INSTANCE;
+    }
+}

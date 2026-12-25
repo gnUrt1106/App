@@ -1,0 +1,824 @@
+{
+  "00119928b1216ad2f6eec2f453b149434bb6b6131b9b7acd05c0e69ef5b7304f": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "003bc0c6824eb7e8e81788f48f8b5e86aac3f478d264791abcbaff82919e5f4f": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "01f1240db2677e6e32a731aee03286ef6473fabe0fe8d396935f17c216cfd9d8": {
+    "bytes": 11162039257,
+    "filename": "CMTOppo_N6_Global17_101_CNODM_TH_bundle_v1.zip",
+    "sha256": "0450bc7ff919a18b789b4df11446683d6ff32e85fcec0798b8ef134ece6eb77e",
+    "url": "https://rom.choimaytau.com/0450bc7ff919a18b789b4df11446683d6ff32e85fcec0798b8ef134ece6eb77e/CMTOppo_N6_Global17_101_CNODM_TH_bundle_v1.zip"
+  },
+  "0264a8cfe75f38e56b131df0ded101122a9e623ae8445a81136cef9b713d426e": {
+    "bytes": 10406635805,
+    "filename": "CMTOppo_FindX8_GLO17_121_CNmodem_INpreload.zip",
+    "sha256": "ee8fa57e2df8f69bd26f651783995756d3b6f0280c960addd13fdcf6565f465c",
+    "url": "https://rom.choimaytau.com/ee8fa57e2df8f69bd26f651783995756d3b6f0280c960addd13fdcf6565f465c/CMTOppo_FindX8_GLO17_121_CNmodem_INpreload.zip"
+  },
+  "0490aea09519206c2982be0f9168ba626ecafca7db344187791b066c2592074a": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "07c87581c400becd8e8528a1821bc256b1de14438c74e889993b47aec7fdf58b": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "08b0e5a9d2ff6121219ab3e76b192387afc741e05112d79cb468016c1ceb2344": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "0adc908e0c8d4681b6567d271e0018c3012cae44d208ad9c9db482638f6c8ac1": {
+    "bytes": 10413625070,
+    "filename": "CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca",
+    "url": "https://rom.choimaytau.com/bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca/CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "0b67b770a588b0225bf55dafad9ca2c72889ef9c7efa916085326d4710c42ba8": {
+    "bytes": 12867823079,
+    "filename": "CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem.zip",
+    "sha256": "bfb8589c8b822b5d4107357ee0ddd1348d1f64fdca40208ecda39cfd54b484f5",
+    "url": "https://rom.choimaytau.com/bfb8589c8b822b5d4107357ee0ddd1348d1f64fdca40208ecda39cfd54b484f5/CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem.zip"
+  },
+  "12fa3884a56ef980bde528e22fa50b80233322a39e9eda8d608429f434a16905": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "143997fdce4d973fadfc0d838d69372b3ea04b7e54dd2eb316ef0a74f0fe3733": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "16b4a8bfa99132deb1631bbad8787df15588a9b670547361e3e75cc8c5dda72c": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "16dcbcb7dc9006f50c5720cd87f116b5b3bb090e0b242c69b3d6155c2fe301d3": {
+    "bytes": 10413625070,
+    "filename": "CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca",
+    "url": "https://rom.choimaytau.com/bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca/CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "181cbca9892baa93f4755996da5c4ebd73b4ee16f26fe17b8549323aa732b8d8": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "1a968f4b0fa48e1efd18f6c471924b4df6f846dbd95c60b57f82137df41136d7": {
+    "bytes": 13115178444,
+    "filename": "CMTOppo_N6_CN17_109_bundle_v1.zip",
+    "sha256": "4af45430e9cf604dff2ed9f8d7bd6663c0285a340d8ef0c81ff02e4a423b70b0",
+    "url": "https://rom.choimaytau.com/4af45430e9cf604dff2ed9f8d7bd6663c0285a340d8ef0c81ff02e4a423b70b0/CMTOppo_N6_CN17_109_bundle_v1.zip"
+  },
+  "1ac64284a5e49d5fc9468694974e5e3761abb34a9d7416737b0c659cb0f17ba6": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "1bc0560ff7b6f477337916e9d096cce3f9f4921ae09428f7075b0407ae353f90": {
+    "bytes": 12195273448,
+    "filename": "CMTOppo_X10PM_GLO17_201_CN202_Keep_Lab.zip",
+    "sha256": "3b804cc695497e08178da35e1ae0cb1451aa446597e1811a87f424c3b6ce9ac1",
+    "url": "https://rom.choimaytau.com/3b804cc695497e08178da35e1ae0cb1451aa446597e1811a87f424c3b6ce9ac1/CMTOppo_X10PM_GLO17_201_CN202_Keep_Lab.zip"
+  },
+  "1c83ede878658317962bc16f989d0f9b0170ff21ddb21762faab62c147eb9ac3": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "1d19e887529afc0cdb82781684a8a377d8137f8645795e5bcb26574826e75924": {
+    "bytes": 10406635805,
+    "filename": "CMTOppo_FindX8_GLO17_121_CNmodem_INpreload.zip",
+    "sha256": "ee8fa57e2df8f69bd26f651783995756d3b6f0280c960addd13fdcf6565f465c",
+    "url": "https://rom.choimaytau.com/ee8fa57e2df8f69bd26f651783995756d3b6f0280c960addd13fdcf6565f465c/CMTOppo_FindX8_GLO17_121_CNmodem_INpreload.zip"
+  },
+  "231e34e7951d01887cf2cf8dbb763105b6d0e82a9ff69b0bd8d010bef73f72c5": {
+    "bytes": 10406635805,
+    "filename": "CMTOppo_FindX8_GLO17_121_CNmodem_INpreload.zip",
+    "sha256": "ee8fa57e2df8f69bd26f651783995756d3b6f0280c960addd13fdcf6565f465c",
+    "url": "https://rom.choimaytau.com/ee8fa57e2df8f69bd26f651783995756d3b6f0280c960addd13fdcf6565f465c/CMTOppo_FindX8_GLO17_121_CNmodem_INpreload.zip"
+  },
+  "235a0d9dc18157fc899bbda468fbeb82ccc262f39803245ac8056597a899a7b3": {
+    "bytes": 12867823079,
+    "filename": "CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem.zip",
+    "sha256": "bfb8589c8b822b5d4107357ee0ddd1348d1f64fdca40208ecda39cfd54b484f5",
+    "url": "https://rom.choimaytau.com/bfb8589c8b822b5d4107357ee0ddd1348d1f64fdca40208ecda39cfd54b484f5/CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem.zip"
+  },
+  "24294cbbb7003541f618b31eb99a01c8c30c76ff9c0d0f047b06f315461b85a8": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "2531b02f7a4172f7649b5ec94f3e6b0c0838d30891d0fe039261dfa2e908be87": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "268c84af91cee3201f9f38d21d97118ccde5f63f50b74d2b426f3240cef37402": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "29ebe9fcd2fb265bfa613e90fe96d34c26505c6c6d89bae472e73643a4804ac2": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "2dd2208336bf598577070e8e454e52d895ac203e7a4da8938f420fd5f581c64c": {
+    "bytes": 10388473468,
+    "filename": "CMTOppo_X8Pro_GLO17_101_IN.zip",
+    "sha256": "43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760",
+    "url": "https://rom.choimaytau.com/43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760/CMTOppo_X8Pro_GLO17_101_IN.zip"
+  },
+  "3874dcea30588e0e5b620ea25b9e876ea3a58b7d5664acbbb91eb1ffbb79915d": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "396d2a82edd7130f2232daff328775290d7e974e0348b64c63698254552f3267": {
+    "bytes": 10388473468,
+    "filename": "CMTOppo_X8Pro_GLO17_101_IN.zip",
+    "sha256": "43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760",
+    "url": "https://rom.choimaytau.com/43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760/CMTOppo_X8Pro_GLO17_101_IN.zip"
+  },
+  "3a39d24ff370cf84ce9b07f552d4e6f0856df1bd58e6a241136b867d9f821be0": {
+    "bytes": 13115178444,
+    "filename": "CMTOppo_N6_CN17_109_bundle_v1.zip",
+    "sha256": "4af45430e9cf604dff2ed9f8d7bd6663c0285a340d8ef0c81ff02e4a423b70b0",
+    "url": "https://rom.choimaytau.com/4af45430e9cf604dff2ed9f8d7bd6663c0285a340d8ef0c81ff02e4a423b70b0/CMTOppo_N6_CN17_109_bundle_v1.zip"
+  },
+  "3ad01d393cece89ec104600dcca6ba60c825af2cdf6afb3456aedc49badf4441": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "3d4b279d341575647deaa752ea032d9f4d401beea6aa8762991c0ee556538f10": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "43b5596bef8e75c753463973bffcbeba5df066a81e34fd7be5f2164b6b9ad103": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "47cf1869d0a15bfd9ed17f4fb57f5b5a17521ecfb8e73dea3ac91a14ed6876f0": {
+    "bytes": 10438851009,
+    "filename": "CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe",
+    "url": "https://rom.choimaytau.com/1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe/CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "49b6bcdf813a31ce48874cdb0593084800711a78cc8f59651a01f6a7ab285df6": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "4c4525adab643a47a7fa160f5329e5d46f46f9cf3f0ea14b49e2e41a16da56c4": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "4f09adf92c22b714e72e7a02975c4c033a45cfda3d78c86e628afd07cd5d2f91": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "51ae722f8a4b66f9611640d7aa73c0baafd157788741d134680df07c2cc9e1f0": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "53f5b090fb2c887011f9be220d54d8279839aa3e8603c7cd0e3a8880200d7064": {
+    "bytes": 10388473468,
+    "filename": "CMTOppo_X8Pro_GLO17_101_IN.zip",
+    "sha256": "43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760",
+    "url": "https://rom.choimaytau.com/43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760/CMTOppo_X8Pro_GLO17_101_IN.zip"
+  },
+  "5a777edf4b5ce0cae1f52d6c2eaf92619b0cbcc18d5b7e068abc4beb6466f7bc": {
+    "bytes": 12868024103,
+    "filename": "CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem_CNMcf.zip",
+    "sha256": "2318d5f9732bc43ecb47c8f6cfeb1dfe4f06edf6e247b72bba7515a3a967f27b",
+    "url": "https://rom.choimaytau.com/2318d5f9732bc43ecb47c8f6cfeb1dfe4f06edf6e247b72bba7515a3a967f27b/CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem_CNMcf.zip"
+  },
+  "5aa65f861ca86a1458d04a0ad28c5c48f55697289982d8a743a802157b7c6bfa": {
+    "bytes": 10406635805,
+    "filename": "CMTOppo_FindX8_GLO17_121_CNmodem_INpreload.zip",
+    "sha256": "ee8fa57e2df8f69bd26f651783995756d3b6f0280c960addd13fdcf6565f465c",
+    "url": "https://rom.choimaytau.com/ee8fa57e2df8f69bd26f651783995756d3b6f0280c960addd13fdcf6565f465c/CMTOppo_FindX8_GLO17_121_CNmodem_INpreload.zip"
+  },
+  "5be07a008f4bf256875f687f9107a65de9b91036c8a2d1f8d8e7eb886829847f": {
+    "bytes": 10388473468,
+    "filename": "CMTOppo_X8Pro_GLO17_101_IN.zip",
+    "sha256": "43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760",
+    "url": "https://rom.choimaytau.com/43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760/CMTOppo_X8Pro_GLO17_101_IN.zip"
+  },
+  "5f81e870a3f5aa32f9f897593ea22ab7619065ab1f8df0ccd23d2771f8407df5": {
+    "bytes": 10413625070,
+    "filename": "CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca",
+    "url": "https://rom.choimaytau.com/bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca/CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "671760d6a3a95be6ec70832ffecf498d9bf13244aeccfd26abb938937f27b5b9": {
+    "bytes": 10438851009,
+    "filename": "CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe",
+    "url": "https://rom.choimaytau.com/1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe/CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "675a322f29c074bf74c50738f2a42ba2282fbfe354098f94ca51b74b1aa1c7ab": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "68a2384af2f8374c8e3a5ec4f82dd79aee9ec8cf8d617cd897f4ac41afe3ce09": {
+    "bytes": 12867823079,
+    "filename": "CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem.zip",
+    "sha256": "bfb8589c8b822b5d4107357ee0ddd1348d1f64fdca40208ecda39cfd54b484f5",
+    "url": "https://rom.choimaytau.com/bfb8589c8b822b5d4107357ee0ddd1348d1f64fdca40208ecda39cfd54b484f5/CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem.zip"
+  },
+  "68eeb6a4e6ba925f89e9c0fc37367998b4c480956afdfc47cea74ea0e5466083": {
+    "bytes": 10413625070,
+    "filename": "CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca",
+    "url": "https://rom.choimaytau.com/bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca/CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "690b7d53dd8f4d75c6b57a4fb910075f2c7b1d8d56758ceb257e0dd5c8dc6ce7": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "6aa70a4d2b2e6562fd702639197cb0fec3bafd0e7d452e94fa39b9fe48c2c67c": {
+    "bytes": 12868024103,
+    "filename": "CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem_CNMcf.zip",
+    "sha256": "2318d5f9732bc43ecb47c8f6cfeb1dfe4f06edf6e247b72bba7515a3a967f27b",
+    "url": "https://rom.choimaytau.com/2318d5f9732bc43ecb47c8f6cfeb1dfe4f06edf6e247b72bba7515a3a967f27b/CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem_CNMcf.zip"
+  },
+  "6d526d53e0e84be81bfc9da03b34afa4871e9093570551aaf48b11e68e8234ec": {
+    "bytes": 8067422387,
+    "filename": "CMTOppo_PadMini_IN16_601_clean.zip",
+    "sha256": "8fe597d445e5cfd67ca84c17f8bba3bf27dfec759a297d996e765f1978c8fec0",
+    "url": "https://rom.choimaytau.com/8fe597d445e5cfd67ca84c17f8bba3bf27dfec759a297d996e765f1978c8fec0/CMTOppo_PadMini_IN16_601_clean.zip"
+  },
+  "6f2dda3719b1e895b86761a998bfbb842dccfdf4f54ff48665d444cac575e2a3": {
+    "bytes": 10438851009,
+    "filename": "CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe",
+    "url": "https://rom.choimaytau.com/1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe/CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "7500cb15ccb1199bc630bd48bb63c6dddbf1d89552b325f0d9502780a88f559e": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "7557f6276b663089ca2593c69892a4debe05e1a0a376cbc0b15f1dc231eedf81": {
+    "bytes": 10388473468,
+    "filename": "CMTOppo_X8Pro_GLO17_101_IN.zip",
+    "sha256": "43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760",
+    "url": "https://rom.choimaytau.com/43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760/CMTOppo_X8Pro_GLO17_101_IN.zip"
+  },
+  "7644d5af1844ccdefb871136679cf51d8ed4c0e84c14ce7989efa6204fe0997e": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "7989b374e63e8ff1f85d0a2a8d684907dc9e6e2cb2abe9928815d69edcf00413": {
+    "bytes": 11162039257,
+    "filename": "CMTOppo_N6_Global17_101_CNODM_TH_bundle_v1.zip",
+    "sha256": "0450bc7ff919a18b789b4df11446683d6ff32e85fcec0798b8ef134ece6eb77e",
+    "url": "https://rom.choimaytau.com/0450bc7ff919a18b789b4df11446683d6ff32e85fcec0798b8ef134ece6eb77e/CMTOppo_N6_Global17_101_CNODM_TH_bundle_v1.zip"
+  },
+  "79bcd96e7192204db34d6bf6345fd7cf19b85acde81d99a73511a6ee54a6a829": {
+    "bytes": 12868024103,
+    "filename": "CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem_CNMcf.zip",
+    "sha256": "2318d5f9732bc43ecb47c8f6cfeb1dfe4f06edf6e247b72bba7515a3a967f27b",
+    "url": "https://rom.choimaytau.com/2318d5f9732bc43ecb47c8f6cfeb1dfe4f06edf6e247b72bba7515a3a967f27b/CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem_CNMcf.zip"
+  },
+  "80472bd6644f059d1a7580689c2c86e13c19d3e8c609732e2cbd08a279f9145d": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "82a3fe882ddc07876904d4c1e72fad99b796556a5c280bd6082a6a2077312fd8": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "82cacd82f5e27e8b11950f9b04a232dedaf519727c76eda5eda8fd4f7cbc95b1": {
+    "bytes": 10388473468,
+    "filename": "CMTOppo_X8Pro_GLO17_101_IN.zip",
+    "sha256": "43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760",
+    "url": "https://rom.choimaytau.com/43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760/CMTOppo_X8Pro_GLO17_101_IN.zip"
+  },
+  "83ebc66d2280b37311fb839faa654f8d7780b497922fca4ffeadbb2c61257e40": {
+    "bytes": 12195273448,
+    "filename": "CMTOppo_X10PM_GLO17_201_CN202_Keep_Lab.zip",
+    "sha256": "3b804cc695497e08178da35e1ae0cb1451aa446597e1811a87f424c3b6ce9ac1",
+    "url": "https://rom.choimaytau.com/3b804cc695497e08178da35e1ae0cb1451aa446597e1811a87f424c3b6ce9ac1/CMTOppo_X10PM_GLO17_201_CN202_Keep_Lab.zip"
+  },
+  "867a64f17b98e5bf5ddd50e5ac5b6a647f025c09af4b1edfa672a87f40172c51": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "88c2ff69a2bf670193118e0d65ea831b4a1d2573acc000bd88cb28cfcb57d018": {
+    "bytes": 12867823079,
+    "filename": "CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem.zip",
+    "sha256": "bfb8589c8b822b5d4107357ee0ddd1348d1f64fdca40208ecda39cfd54b484f5",
+    "url": "https://rom.choimaytau.com/bfb8589c8b822b5d4107357ee0ddd1348d1f64fdca40208ecda39cfd54b484f5/CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem.zip"
+  },
+  "8ab0437c3381661b27b5eab289dfc7f9832fbc0dc387c91b2ca869cdd59cc8b2": {
+    "bytes": 10406635805,
+    "filename": "CMTOppo_FindX8_GLO17_121_CNmodem_INpreload.zip",
+    "sha256": "ee8fa57e2df8f69bd26f651783995756d3b6f0280c960addd13fdcf6565f465c",
+    "url": "https://rom.choimaytau.com/ee8fa57e2df8f69bd26f651783995756d3b6f0280c960addd13fdcf6565f465c/CMTOppo_FindX8_GLO17_121_CNmodem_INpreload.zip"
+  },
+  "8b1a1fdd41c897bbabf2c1eba957f0ec53075d78f5545068d0c1d54fa9bec85e": {
+    "bytes": 12867823079,
+    "filename": "CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem.zip",
+    "sha256": "bfb8589c8b822b5d4107357ee0ddd1348d1f64fdca40208ecda39cfd54b484f5",
+    "url": "https://rom.choimaytau.com/bfb8589c8b822b5d4107357ee0ddd1348d1f64fdca40208ecda39cfd54b484f5/CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem.zip"
+  },
+  "8bddf428fd9e1a396c04862d75206dad0c81e5bf6ed5f5b0e55616dfced30174": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "8d5e8f488adad3f9ff121645e6a8ea799848af3305487289ce70e8bcb39c0042": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "8e042d3539b29e4b53f3c9cfa8c6ea9af3afcd18466b7bf87859b0e58e6f5f5b": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "8eeb3c7a335c2703733dd735bc988d0adcda9fd42c4f34d0615aa5eb63f97254": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "90ed837e97304ece36e18efeeef41624fc33a59125fc63778d721aa66e49e363": {
+    "bytes": 9938134295,
+    "filename": "CMTOppo_PadMini_CN17_104_return.zip",
+    "sha256": "d78c025cb24e4851ec287d107ca41b7293f617cf4fe33c825b25ed0ba9f14a77",
+    "url": "https://rom.choimaytau.com/d78c025cb24e4851ec287d107ca41b7293f617cf4fe33c825b25ed0ba9f14a77/CMTOppo_PadMini_CN17_104_return.zip"
+  },
+  "91c3dbfe628ad6c82d3c8559ddbcf4848f32dd10988a928798bbb5d303cfe92e": {
+    "bytes": 12195273448,
+    "filename": "CMTOppo_X10PM_GLO17_201_CN202_Keep_Lab.zip",
+    "sha256": "3b804cc695497e08178da35e1ae0cb1451aa446597e1811a87f424c3b6ce9ac1",
+    "url": "https://rom.choimaytau.com/3b804cc695497e08178da35e1ae0cb1451aa446597e1811a87f424c3b6ce9ac1/CMTOppo_X10PM_GLO17_201_CN202_Keep_Lab.zip"
+  },
+  "967f5c71ef8f1a91aae75fec99749d4328f49d404e0a9264e6dfad9e38d972e9": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "971babc601497575a1e5c8ae9eb1644a13f3994e3df4bc2339a5f15dc4b0f483": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "9d95aa2fd8bbc744aa891e04cd262dbd0260c623b8835199656659f31bf6e8d8": {
+    "bytes": 10438851009,
+    "filename": "CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe",
+    "url": "https://rom.choimaytau.com/1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe/CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "9e0ea902f967f4974e8bd3bc518d3687d4c8c9ace7bdbe0fad5f6ed8c7a3d524": {
+    "bytes": 10438851009,
+    "filename": "CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe",
+    "url": "https://rom.choimaytau.com/1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe/CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "a12f40656842be616604e4afb468e11c3acc196d70058de8cd214056d0428d14": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "a1b49ce6d903f709170a9eb9a818ec9f707143c2acbf007b0995c8860082f854": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "a30a2c8d0ffe84c0ea93b7c41f3443bff64e883cab3b3ae295ff1dbf83e1c3d6": {
+    "bytes": 11162039257,
+    "filename": "CMTOppo_N6_Global17_101_CNODM_TH_bundle_v1.zip",
+    "sha256": "0450bc7ff919a18b789b4df11446683d6ff32e85fcec0798b8ef134ece6eb77e",
+    "url": "https://rom.choimaytau.com/0450bc7ff919a18b789b4df11446683d6ff32e85fcec0798b8ef134ece6eb77e/CMTOppo_N6_Global17_101_CNODM_TH_bundle_v1.zip"
+  },
+  "a3ba236617838f946e36bc69fd7c89e592e7f22c3453c3e34ae653624fd68d77": {
+    "bytes": 11259014276,
+    "filename": "CMTOppo_X9Ultra_SIM_GLO17_101_wide_v2.zip",
+    "sha256": "e10c51b64e2fefa5ba02c2989279eb9d26bcfc9168c35f5937a4b81433fa96fc",
+    "url": "https://rom.choimaytau.com/e10c51b64e2fefa5ba02c2989279eb9d26bcfc9168c35f5937a4b81433fa96fc/CMTOppo_X9Ultra_SIM_GLO17_101_wide_v2.zip"
+  },
+  "a557287c76e06fbbcb8e26dd10d8fe598c3a7f79364af842909ff0588ee95e34": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "a6917238aa91be56bd04befc711d2abc06eb5688c604db47380bfd0bd0218a67": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "a694b77b7115cf17b7f7181ac7b6d9a0a0de7b1f8a49084adc788beef6a975c8": {
+    "bytes": 10438851009,
+    "filename": "CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe",
+    "url": "https://rom.choimaytau.com/1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe/CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "a75aa0071158652b7538d68c3bfeafb0da0f7f528e9550029a7971fe14f87049": {
+    "bytes": 10406635805,
+    "filename": "CMTOppo_FindX8_GLO17_121_CNmodem_INpreload.zip",
+    "sha256": "ee8fa57e2df8f69bd26f651783995756d3b6f0280c960addd13fdcf6565f465c",
+    "url": "https://rom.choimaytau.com/ee8fa57e2df8f69bd26f651783995756d3b6f0280c960addd13fdcf6565f465c/CMTOppo_FindX8_GLO17_121_CNmodem_INpreload.zip"
+  },
+  "a8345c2ae6d21862bef80c6e6931fcbae899f86f195a1c801a6138a94d8c1ff8": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "a85902b1091d2a7a75048732f511c29bc445a58cfec785143e6950f01c02c0a0": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "a88b2da661e9242590e0199277f6f9a4b86c727c25c45f4cc0a1b5b992578347": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "aaa5932e80f4563fac1b2bb1f6ef3bebfef9d0ac2fa1e1fd39616da56ea1f98c": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "aafbd95359aaf153ab55c1a852c599c04ef9ae9c6203e795442f5c95dfe96764": {
+    "bytes": 11162039257,
+    "filename": "CMTOppo_N6_Global17_101_CNODM_TH_bundle_v1.zip",
+    "sha256": "0450bc7ff919a18b789b4df11446683d6ff32e85fcec0798b8ef134ece6eb77e",
+    "url": "https://rom.choimaytau.com/0450bc7ff919a18b789b4df11446683d6ff32e85fcec0798b8ef134ece6eb77e/CMTOppo_N6_Global17_101_CNODM_TH_bundle_v1.zip"
+  },
+  "ad3d936793e383f005276a347e5be8899ba7b3e18ca80b2e89da7c277cd39d53": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "adbcb29ae9cfc4310da3343cd5488a7209fc429b1139b717bad94abc240c87f6": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "adf47c513d3f1020b9dc2d5fd07ec167e1833b1477566ea9bae7a10c405ab03c": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "b0e7d5cdeae0e843a76ffdb5114575c333b19c0d0e7ceba64a196b7d64eebdb5": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "b25fcf9e501f687e06065a8a1b35b2f0c474a020467bd7958332edfd42d7f960": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "b2fc4a2d2f5439712f74ff8ea17dba70a3532b99514af5e6b9af36120b6fd288": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "b31bbaedccf070a82982e60a709805d9b2111d513674e9c801529fbaf850cf30": {
+    "bytes": 10413625070,
+    "filename": "CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca",
+    "url": "https://rom.choimaytau.com/bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca/CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "b567566a72954931d834c3414282853157f4e936daea0c72f9b4512c8cca317e": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "b61ab1ddc862276b03ff6f1022b6b1f2a46b7dbd9d07794e719d86c6b737f914": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "b63bc0f38f6e4fd8525d443b8c9451dce8f9f480bae45bb5343c8b1f5c125e24": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "b7b6eea34f48431dd46a373e3c5541fdb80c43c88e64fcfccd8b10199b4f920c": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "b877b882618275e9675f2684c4428ce87f1bf637f7199a91bd10d227a09d2c82": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "b91d2f0585aae486dbd716bf9350bc245d0b1bfde1b9799ac6f20fc39748bd21": {
+    "bytes": 10388473468,
+    "filename": "CMTOppo_X8Pro_GLO17_101_IN.zip",
+    "sha256": "43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760",
+    "url": "https://rom.choimaytau.com/43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760/CMTOppo_X8Pro_GLO17_101_IN.zip"
+  },
+  "bd24a0391ae80b84cce9a85f2d030b822c441c9600c528d051e4a3138b2013ad": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "bd9c5bb75e78f24b67a29747f4d7b35417b0428adf9270001214b62344060433": {
+    "bytes": 10388473468,
+    "filename": "CMTOppo_X8Pro_GLO17_101_IN.zip",
+    "sha256": "43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760",
+    "url": "https://rom.choimaytau.com/43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760/CMTOppo_X8Pro_GLO17_101_IN.zip"
+  },
+  "bedcbef5d6fee09b761e2a5df51123690cbdddeeff2896a753388deeb851da3d": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "c3f31bac0969948407bb0c24b1a6e88a739c973874f6c9547d65fd247adcc23a": {
+    "bytes": 12868024103,
+    "filename": "CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem_CNMcf.zip",
+    "sha256": "2318d5f9732bc43ecb47c8f6cfeb1dfe4f06edf6e247b72bba7515a3a967f27b",
+    "url": "https://rom.choimaytau.com/2318d5f9732bc43ecb47c8f6cfeb1dfe4f06edf6e247b72bba7515a3a967f27b/CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem_CNMcf.zip"
+  },
+  "c9b69203bd74777b98e2575149c250ee4eddf8038debd031550fdb8373675cee": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "c9d8ba0c17797a1740646d83d7dd2fd30a9d535bcdb2e4114166f87e67216220": {
+    "bytes": 12195273448,
+    "filename": "CMTOppo_X10PM_GLO17_201_CN202_Keep_Lab.zip",
+    "sha256": "3b804cc695497e08178da35e1ae0cb1451aa446597e1811a87f424c3b6ce9ac1",
+    "url": "https://rom.choimaytau.com/3b804cc695497e08178da35e1ae0cb1451aa446597e1811a87f424c3b6ce9ac1/CMTOppo_X10PM_GLO17_201_CN202_Keep_Lab.zip"
+  },
+  "d08490dd0daec99806f3b018823df6e2e87a794b1f1664d30a875aa4725ecba2": {
+    "bytes": 10388473468,
+    "filename": "CMTOppo_X8Pro_GLO17_101_IN.zip",
+    "sha256": "43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760",
+    "url": "https://rom.choimaytau.com/43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760/CMTOppo_X8Pro_GLO17_101_IN.zip"
+  },
+  "d0f45b618d7bfae01e791a9a8cc901006c29d68f4c7e8f37c97f782f69dfb96c": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "d2f935461fe6915144bcfaecb343d4ab8f1e751241e7de190312db3752bbebe2": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "d4752be4fb57e05d3d6898ea90139e94604e760ff183fc8ac3324e887e39a363": {
+    "bytes": 11162039257,
+    "filename": "CMTOppo_N6_Global17_101_CNODM_TH_bundle_v1.zip",
+    "sha256": "0450bc7ff919a18b789b4df11446683d6ff32e85fcec0798b8ef134ece6eb77e",
+    "url": "https://rom.choimaytau.com/0450bc7ff919a18b789b4df11446683d6ff32e85fcec0798b8ef134ece6eb77e/CMTOppo_N6_Global17_101_CNODM_TH_bundle_v1.zip"
+  },
+  "d7842bd12d616ba69839c7090c322be5f53353150269bd46cdae690ee7752293": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "d86a97d9151279a47044c28070a7081de667e7ef1fd3f45f61e7d9f710f111a8": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "d98777263466e92c5e424322319d09dae8f7a9caec0dbc764a367fe9839e5d32": {
+    "bytes": 11162039257,
+    "filename": "CMTOppo_N6_Global17_101_CNODM_TH_bundle_v1.zip",
+    "sha256": "0450bc7ff919a18b789b4df11446683d6ff32e85fcec0798b8ef134ece6eb77e",
+    "url": "https://rom.choimaytau.com/0450bc7ff919a18b789b4df11446683d6ff32e85fcec0798b8ef134ece6eb77e/CMTOppo_N6_Global17_101_CNODM_TH_bundle_v1.zip"
+  },
+  "dbeaf8d5514c5d377035c20a520bdd8e661ae4b62e000ffacd4ad1efe9786aab": {
+    "bytes": 10438851009,
+    "filename": "CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe",
+    "url": "https://rom.choimaytau.com/1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe/CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "deffb18d9a3707a73490e61a82b8cb85813c9774bdb4e416d6ecf543d1b14ebe": {
+    "bytes": 9942456753,
+    "filename": "CMTOppo_X9Pro_CN400_bundle_v2.zip",
+    "sha256": "e2498f26d656850b3d99ffef5facaed863cb07f9ba7faa4810842d7a8688ec9f",
+    "url": "https://rom.choimaytau.com/e2498f26d656850b3d99ffef5facaed863cb07f9ba7faa4810842d7a8688ec9f/CMTOppo_X9Pro_CN400_bundle_v2.zip"
+  },
+  "df7617b190499956efd6f0f2efa3c50470953f3a573ef455da121d5ef4c4534f": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "e06810ed9b7c00b13d2d755a5a9b08053829f3b4855c17b3f89380833d75262e": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "e08ab1e3888facc8bfa94d176efc7b54c84ecb536e4d3927fab62b43302ec21d": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "e0f17ea14809f19281abe5b89eeb99a327edfb2e1a96acbbe411c1ffb4ce2aa0": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "e2ac843fe7ad50a438ad04df69890303ceabae5b33e53fccc7368b2257d470b0": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "e47236feca2cf282d175aac73861f11fae23e9d79b9bdf36521b2c0c2ca4da73": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "e47d59eef8f513769c51eb340f99960220a2e6f321e5a7318d9cc88376bfa10f": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "e5533d28758e9fd6d2362a2b9543991c1e09b339fc1cabaf63ba7d599a04f4e5": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "e69f371627537058654a81eccaa9424592273204c8e55f2f2401cf62d406b6ad": {
+    "bytes": 10413625070,
+    "filename": "CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca",
+    "url": "https://rom.choimaytau.com/bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca/CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "e8e863c61b493c048905efbf6e82026742ad0c6bcf8da6e7af8b17165d4dcfdc": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "edb3de3127a05d91269de14bada6743fd7ba756a777d366eef9e570d30022a3d": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "f2b71582a13ef6f7438cdfc3a5b5e2ce4147fb5ebbba62955e14fe61fde4a1a2": {
+    "bytes": 10438851009,
+    "filename": "CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe",
+    "url": "https://rom.choimaytau.com/1b1f42e61a33a8238c112ad8fcc399fb9d44a90184c26f1e8c2595083dff18fe/CMTOppo_x8_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "f3c3bbc58feba510af69d845f2beabfccf8529153c84082ce60d2a575458458f": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "f3c9df5bff6856aab22c2f5ca5e9f73e62efc402f6998ae4fd836af9c7be472e": {
+    "bytes": 10448318772,
+    "filename": "CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip",
+    "sha256": "af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2",
+    "url": "https://rom.choimaytau.com/af0b904eb88081bbd8395e6f1c0862b782cce1722aa44786b1b1e2ad325429e2/CMTOppo_X9Pro_GLO17_102_CNODM_CNMCF_trial.zip"
+  },
+  "f49007c2b1b99a54a46b8ff17f0e6ac4750720e408e8a16f387cee08dcdf6f3e": {
+    "bytes": 10664438145,
+    "filename": "CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip",
+    "sha256": "d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0",
+    "url": "https://rom.choimaytau.com/d8140e39daab70388e251ec0c7b3916e9404740dcd5f8b5c44487ca02ce20ad0/CMTOppo_FindX9_GLO17_100_CNODM_CNMCF_CNmodem_IN.zip"
+  },
+  "f64acc1946a399efaf304c8364572776ca9a2aefffb70febce4380042307a949": {
+    "bytes": 10413625070,
+    "filename": "CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip",
+    "sha256": "bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca",
+    "url": "https://rom.choimaytau.com/bd849153f2f491347b94383290fe0e86e0e3930c89c56098d13a989e444055ca/CMTOppo_x8pro_GLO17_CN17_ODM_Modem_Keep.zip"
+  },
+  "f86c223fbe3fd7a9753f900f9d0ba56bbc108412a9e089d099d2e0a171edca01": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "f9fb58499c27a1c0736ffe22faca81a68d8abc4a1a80fcbecf027d2ad5d5050b": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "fb609fc09947dba008e7eeac7a9d302c786a54ebec601492fb981c5296609747": {
+    "bytes": 10388473468,
+    "filename": "CMTOppo_X8Pro_GLO17_101_IN.zip",
+    "sha256": "43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760",
+    "url": "https://rom.choimaytau.com/43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760/CMTOppo_X8Pro_GLO17_101_IN.zip"
+  },
+  "fdc3950833893246a81e2521ae2dbbcd7b8ba097edeb5bcb5ff3e2f04d6ee7d6": {
+    "bytes": 10754814185,
+    "filename": "CMTOppo_X9Pro_Global17_102_Keep_Full.zip",
+    "sha256": "fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b",
+    "url": "https://rom.choimaytau.com/fee511699b0947c0eea8e640475b706cc33cbfee6d60024c95a9c84d3408104b/CMTOppo_X9Pro_Global17_102_Keep_Full.zip"
+  },
+  "fe66f66eef421cd6c094f009a90121601badaf61cfd3e6e3fd019d2af95b867b": {
+    "bytes": 10388473468,
+    "filename": "CMTOppo_X8Pro_GLO17_101_IN.zip",
+    "sha256": "43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760",
+    "url": "https://rom.choimaytau.com/43aae7cf4f010c3394e833b3d43ee5cf3e34047e510ec7dffae0b13129e39760/CMTOppo_X8Pro_GLO17_101_IN.zip"
+  },
+  "ff7c0eb1e881ccefa6b6bec3d26d0d36054cb31f568f9a3957a4ead5af5f5604": {
+    "bytes": 12868024103,
+    "filename": "CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem_CNMcf.zip",
+    "sha256": "2318d5f9732bc43ecb47c8f6cfeb1dfe4f06edf6e247b72bba7515a3a967f27b",
+    "url": "https://rom.choimaytau.com/2318d5f9732bc43ecb47c8f6cfeb1dfe4f06edf6e247b72bba7515a3a967f27b/CMTOppo_Find_X10_CPH2911_17.0.0.103_VN_CNODM_CNModem_CNMcf.zip"
+  },
+  "v2_x10pm_cn202_glo201_wipe": {
+    "filename": "CMTOppo_X10PM_GLO17_201_CN202_Wipe_Lab.zip",
+    "bytes": 12195274628,
+    "sha256": "6793db9d5b14954a65a775c12f38ee81512d5e13d22f196cd451c7bae3c10a08",
+    "url": "https://rom.choimaytau.com/6793db9d5b14954a65a775c12f38ee81512d5e13d22f196cd451c7bae3c10a08/CMTOppo_X10PM_GLO17_201_CN202_Wipe_Lab.zip"
+  }
+}
