@@ -1,0 +1,28 @@
+package com.xuannguyen.cmtoppo.ui;
+
+import androidx.compose.runtime.Composer;
+import androidx.compose.runtime.Updater;
+import kotlin.Unit;
+import kotlin.jvm.functions.Function2;
+
+/* JADX INFO: compiled from: r8-map-id-bd68f3de17494783e19a7fc02ad20e5be58a6c781d4227cdb9555de6a539f13a */
+/* JADX INFO: loaded from: classes.dex */
+public final /* synthetic */ class UeWorkflowUiKt$$ExternalSyntheticLambda403 implements Function2 {
+    public /* synthetic */ String f$0;
+    public /* synthetic */ long f$1;
+    public /* synthetic */ long f$2;
+    public /* synthetic */ short f$3;
+    public /* synthetic */ byte f$4;
+
+    @Override // kotlin.jvm.functions.Function2
+    public final Object invoke(Object obj, Object obj2) {
+        String str = this.f$0;
+        long j = this.f$1;
+        long j2 = this.f$2;
+        short s = this.f$3;
+        byte b = this.f$4;
+        ((Integer) obj2).getClass();
+        UeWorkflowUiKt.m687UeStepNumberRIQooxk(str, j, j2, (Composer) obj, Updater.updateChangedFlags(s | 1), b);
+        return Unit.INSTANCE;
+    }
+}

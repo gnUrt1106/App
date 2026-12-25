@@ -1,0 +1,18 @@
+CMT Oppo connection components
+
+LibADB Android 3.1.1, commit c849886ebc6d48e7b46d967e78a6bb65c90c3b74.
+CMT selects Apache-2.0 from its dual license. See libadb/COPYING and LICENSES.
+Sources and local patches: third_party/libadb in the CMT source tree.
+https://github.com/MuntashirAkon/libadb-android/tree/3.1.1
+Includes code Copyright 2013 Cameron Gutman (BSD-3-Clause),
+Copyright 2020 Sam Palmer (BSD-3-Clause), Copyright 2013 Google Inc. (MIT),
+Copyright 2020 南宫雪珊 and Copyright 2022 Muntashir Al-Islam.
+
+SPAKE2 Android 2.2.1: LGPL-3.0, see spake2-license.txt and libadb/LICENSES/GPL-3.0-or-later.
+https://github.com/MuntashirAkon/spake2-java/tree/2.2.1
+
+Conscrypt 2.5.3: Apache-2.0, see conscrypt_license.txt, conscrypt_notice.txt and LICENSE.*.txt.
+https://github.com/google/conscrypt/tree/2.5.3
+
+Bouncy Castle 1.81: see bouncycastle-license.txt extracted from the pinned library.
+https://www.bouncycastle.org/licence.html

@@ -1,0 +1,45 @@
+package com.xuannguyen.cmtoppo.core;
+
+import kotlin.ResultKt;
+import kotlin.enums.EnumEntriesList;
+
+/* JADX WARN: Enum visitor error
+jadx.core.utils.exceptions.JadxRuntimeException: Can't remove SSA var: r0v1 com.xuannguyen.cmtoppo.core.ZaloAudioMode[], still in use, count: 1, list:
+  (r0v1 com.xuannguyen.cmtoppo.core.ZaloAudioMode[]) from 0x001e: INVOKE (r0v1 com.xuannguyen.cmtoppo.core.ZaloAudioMode[]) STATIC call: kotlin.ResultKt.enumEntries(java.lang.Enum[]):kotlin.enums.EnumEntriesList A[MD:(java.lang.Enum[]):kotlin.enums.EnumEntriesList (m), WRAPPED] (LINE:31)
+	at jadx.core.utils.InsnRemover.removeSsaVar(InsnRemover.java:164)
+	at jadx.core.utils.InsnRemover.unbindResult(InsnRemover.java:129)
+	at jadx.core.utils.InsnRemover.lambda$unbindInsns$1(InsnRemover.java:101)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+	at jadx.core.utils.InsnRemover.unbindInsns(InsnRemover.java:100)
+	at jadx.core.utils.InsnRemover.removeAllAndUnbind(InsnRemover.java:257)
+	at jadx.core.dex.visitors.EnumVisitor.convertToEnum(EnumVisitor.java:187)
+	at jadx.core.dex.visitors.EnumVisitor.visit(EnumVisitor.java:102)
+ */
+/* JADX WARN: Failed to restore enum class, 'enum' modifier and super class removed */
+/* JADX INFO: compiled from: r8-map-id-bd68f3de17494783e19a7fc02ad20e5be58a6c781d4227cdb9555de6a539f13a */
+/* JADX INFO: loaded from: classes.dex */
+public final class ZaloAudioMode {
+    Apply("apply"),
+    Revert("revert");
+
+    public static final /* synthetic */ EnumEntriesList $ENTRIES;
+    public static final SimUpgrade Companion = new SimUpgrade();
+    public final String wire;
+
+    static {
+        $ENTRIES = ResultKt.enumEntries(new ZaloAudioMode[]{r0, r1});
+    }
+
+    public ZaloAudioMode(String str) {
+        super(str, i);
+        this.wire = str;
+    }
+
+    public static ZaloAudioMode valueOf(String str) {
+        return (ZaloAudioMode) Enum.valueOf(ZaloAudioMode.class, str);
+    }
+
+    public static ZaloAudioMode[] values() {
+        return (ZaloAudioMode[]) $VALUES.clone();
+    }
+}
