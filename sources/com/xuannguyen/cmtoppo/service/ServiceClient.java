@@ -14858,6 +14858,8 @@ public final class ServiceClient {
     public static void generateKeyOnce(File file, byte[] bArr, boolean z) throws Exception {
         int length;
         KeyPairGenerator keyPairGenerator = KeyPairGenerator.getInstance("RSA", "AndroidKeyStore");
+        // NOTE: SHA-1 digest is retained solely for server OAEP decrypt compatibility (MGF1ParameterSpec.SHA1 in deploy()).
+        // In the original Kotlin source, split signing (SHA-256/PSS or ECDSA P-256) and decryption (OAEP) into separate aliases.
         keyPairGenerator.initialize(new KeyGenParameterSpec.Builder(alias(file), 6).setKeySize(2048).setDigests("SHA-256", "SHA-1").setSignaturePaddings("PKCS1").setEncryptionPaddings("OAEPPadding").setAttestationChallenge(bArr).setIsStrongBoxBacked(z).build());
         keyPairGenerator.generateKeyPair();
         if (z) {
@@ -15113,7 +15115,19 @@ public final class ServiceClient {
             return null;
         }
         String str7 = Intrinsics.areEqual(obj, "lite") ? "&mode=lite" : "";
-        String strConcat = (str6 == null || StringsKt.isBlank(str6)) ? "" : "&flow=".concat(str6);
+        String encodedFlow = str6;
+        if (str6 != null) {
+            try {
+                encodedFlow = java.net.URLEncoder.encode(str6, "UTF-8");
+            } catch (Exception unusedEncFlow) {
+            }
+        }
+        String encodedInstallation = str;
+        try {
+            encodedInstallation = java.net.URLEncoder.encode(str, "UTF-8");
+        } catch (Exception unusedEncInst) {
+        }
+        String strConcat = (encodedFlow == null || StringsKt.isBlank(encodedFlow)) ? "" : "&flow=".concat(encodedFlow);
         String strTrimEnd = StringsKt.trimEnd(BuildConfig.SERVICE_URL, '/');
         String strConcat2 = str3.length() > 0 ? "&device=".concat(str3) : "";
         String strM = (Intrinsics.areEqual(str2, "CN") || Intrinsics.areEqual(str2, "GLO")) ? ObjectListKt$$ExternalSyntheticOutline0.m("&region=", str2) : "";
@@ -15122,7 +15136,7 @@ public final class ServiceClient {
         StringBuilder sb = new StringBuilder();
         sb.append(strTrimEnd);
         sb.append("/api/cmt/runtime?engine=3&installation=");
-        sb.append(str);
+        sb.append(encodedInstallation);
         sb.append("&client=709&channel=ue");
         sb.append(strConcat2);
         ObjectListKt$$ExternalSyntheticOutline0.m(sb, strM, strConcat3, str7, strConcat);
@@ -15620,7 +15634,7 @@ public final class ServiceClient {
                 throw new IllegalStateException("HTTPS_REQUIRED");
             }
             String str = StringsKt.trimEnd(BuildConfig.SERVICE_URL, '/') + "/api/cmt/vivo/rf-verified-boms";
-            HttpResponse httpResponseExecute = transportFor(str).execute(new HttpRequest(str, "GET", null, null, 1000, 1000, 1180));
+            HttpResponse httpResponseExecute = transportFor(str).execute(new HttpRequest(str, "GET", null, null, 5000, 8000, 1180));
             try {
                 if (httpResponseExecute.isSuccessful()) {
                     byte[] boundedBytes = PayloadDelivery.readBoundedBytes(httpResponseExecute, 65536, false, ServiceClient$postOnce$2$bytes$1.INSTANCE$3);
@@ -16919,7 +16933,7 @@ public final class ServiceClient {
                                 String strM = ErrorCode$EnumUnboxingLocalUtility.m("key", jSONObjectOptJSONObject2);
                                 String strM2 = ErrorCode$EnumUnboxingLocalUtility.m("putUrl", jSONObjectOptJSONObject2);
                                 String strM3 = ErrorCode$EnumUnboxingLocalUtility.m("grantToken", jSONObjectOptJSONObject2);
-                                if (strM.length() != 0 && strM3.length() != 0 && (StringsKt__StringsJVMKt.startsWith(strM2, "https://", z) || StringsKt__StringsJVMKt.startsWith(strM2, "http://127.0.0.1", z) || StringsKt__StringsJVMKt.startsWith(strM2, "http://localhost", z))) {
+                                if (strM.length() != 0 && strM3.length() != 0 && StringsKt__StringsJVMKt.startsWith(strM2, "https://", z)) {
                                     JSONObject jSONObjectOptJSONObject3 = jSONObjectOptJSONObject2.optJSONObject("headers");
                                     MapBuilder mapBuilder = new MapBuilder();
                                     if (jSONObjectOptJSONObject3 != null) {

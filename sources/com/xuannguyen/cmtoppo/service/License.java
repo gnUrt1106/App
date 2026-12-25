@@ -39,7 +39,7 @@ public final class License {
             return false;
         }
         License license = (License) obj;
-        return this.wire.equals(license.wire) && this.signature.equals(license.signature);
+        return Arrays.equals(this.wire, license.wire) && Arrays.equals(this.signature, license.signature);
     }
 
     public final int hashCode() {

@@ -108,27 +108,35 @@ public final /* synthetic */ class DebugSessionService$$ExternalSyntheticLambda0
                             ResultKt.createFailure(th3);
                         }
                         String str5 = debugSessionView.id + ":" + debugSessionView.state;
-                        if (str5.equals(DebugSessionService.lastAlertedKey) || !(debugSessionView.getFixReady() || debugSessionView.getTerminal() || debugSessionView.state.equals("ESCALATED_HUMAN"))) {
-                            ArrayList arrayList = debugSessionView.timeline;
-                            ListIterator listIterator = arrayList.listIterator(arrayList.size());
-                            do {
-                                if (!listIterator.hasPrevious()) {
-                                    objPrevious = null;
-                                    break;
-                                }
-                                objPrevious = listIterator.previous();
-                            } while (!Intrinsics.areEqual(((DebugTimelineItem) objPrevious).kind, "admin_reply"));
-                            DebugTimelineItem debugTimelineItem2 = (DebugTimelineItem) objPrevious;
-                            if (debugTimelineItem2 != null && !Intrinsics.areEqual(debugTimelineItem2.id, DebugSessionService.lastAdminReplyId)) {
-                                boolean z = DebugSessionService.lastAdminReplyId.length() > 0;
-                                DebugSessionService.lastAdminReplyId = debugTimelineItem2.id;
-                                if (z) {
-                                    debugSessionService.notifyAlert("Cmtopus · Phản hồi mới (" + debugSessionView.code + ")", debugTimelineItem2.text);
-                                }
-                            }
-                        } else {
+                        boolean isViAlert = java.util.Locale.getDefault().getLanguage().equals("vi");
+                        if (!str5.equals(DebugSessionService.lastAlertedKey) && (debugSessionView.getFixReady() || debugSessionView.getTerminal() || debugSessionView.state.equals("ESCALATED_HUMAN"))) {
                             DebugSessionService.lastAlertedKey = str5;
-                            debugSessionService.notifyAlert(debugSessionView.getFixReady() ? "Cmtopus · Bản sửa lỗi đã sẵn sàng!" : debugSessionView.getTerminal() ? "Cmtopus · Cài đặt hoàn tất!" : "Cmtopus · Kỹ thuật viên đã tiếp nhận", str4);
+                            String alertTitle;
+                            if (debugSessionView.getFixReady()) {
+                                alertTitle = isViAlert ? "CMTOplus · Bản sửa lỗi đã sẵn sàng!" : "CMTOplus · Fix ready!";
+                            } else if (debugSessionView.getTerminal()) {
+                                alertTitle = isViAlert ? "CMTOplus · Cài đặt hoàn tất!" : "CMTOplus · Completed!";
+                            } else {
+                                alertTitle = isViAlert ? "CMTOplus · Kỹ thuật viên đã tiếp nhận" : "CMTOplus · Technician assigned";
+                            }
+                            debugSessionService.notifyAlert(alertTitle, str4);
+                        }
+                        ArrayList arrayList = debugSessionView.timeline;
+                        ListIterator listIterator = arrayList.listIterator(arrayList.size());
+                        do {
+                            if (!listIterator.hasPrevious()) {
+                                objPrevious = null;
+                                break;
+                            }
+                            objPrevious = listIterator.previous();
+                        } while (!Intrinsics.areEqual(((DebugTimelineItem) objPrevious).kind, "admin_reply"));
+                        DebugTimelineItem debugTimelineItem2 = (DebugTimelineItem) objPrevious;
+                        if (debugTimelineItem2 != null && !Intrinsics.areEqual(debugTimelineItem2.id, DebugSessionService.lastAdminReplyId)) {
+                            boolean z = DebugSessionService.lastAdminReplyId.length() > 0;
+                            DebugSessionService.lastAdminReplyId = debugTimelineItem2.id;
+                            if (z) {
+                                debugSessionService.notifyAlert((isViAlert ? "CMTOplus · Phản hồi mới (" : "CMTOplus · New reply (") + debugSessionView.code + ")", debugTimelineItem2.text);
+                            }
                         }
                         if (debugSessionView.getTerminal()) {
                             break;

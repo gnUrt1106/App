@@ -489,7 +489,8 @@ public final class MainActivity extends ComponentActivity {
         EdgeToEdgeApi29 edgeToEdgeApi29 = new EdgeToEdgeApi29();
         Window window = getWindow();
         window.getClass();
-        edgeToEdgeApi29.setUp(systemBarStyle, systemBarStyle2, window, decorView, false, false);
+        boolean isNight = (decorView.getResources().getConfiguration().uiMode & 48) == 32;
+        edgeToEdgeApi29.setUp(systemBarStyle, systemBarStyle2, window, decorView, isNight, isNight);
         handleDeepLink(getIntent());
         MainActivity$$ExternalSyntheticLambda0 mainActivity$$ExternalSyntheticLambda0 = new MainActivity$$ExternalSyntheticLambda0(b);
         mainActivity$$ExternalSyntheticLambda0.f$0 = this;

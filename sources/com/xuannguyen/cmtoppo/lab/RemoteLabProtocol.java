@@ -29,7 +29,7 @@ public final class RemoteLabProtocol {
                 return false;
             }
             Frame frame = (Frame) obj;
-            return this.type == frame.type && this.streamId == frame.streamId && this.payload.equals(frame.payload);
+            return this.type == frame.type && this.streamId == frame.streamId && Arrays.equals(this.payload, frame.payload);
         }
 
         public final int hashCode() {

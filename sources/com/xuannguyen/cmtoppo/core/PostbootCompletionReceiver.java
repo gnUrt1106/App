@@ -35,6 +35,11 @@ import org.json.JSONObject;
 /* JADX INFO: loaded from: classes.dex */
 public final class PostbootCompletionReceiver extends BroadcastReceiver {
     public static final /* synthetic */ int $r8$clinit = 0;
+    private static final AtomicBoolean inFlight = new AtomicBoolean(false);
+
+    public static void clearInFlight() {
+        inFlight.set(false);
+    }
 
     /* JADX WARN: Code duplicated, block: B:54:0x00cd  */
     public static void handlePostbootCheck(Context context, File file) throws JSONException, InterruptedException {
@@ -222,7 +227,7 @@ public final class PostbootCompletionReceiver extends BroadcastReceiver {
         }
         if (action.equals("android.intent.action.LOCKED_BOOT_COMPLETED") || action.equals("android.intent.action.BOOT_COMPLETED")) {
             File file = new File(context.createDeviceProtectedStorageContext().getNoBackupFilesDir(), "postboot-watch-ue.json");
-            if (file.isFile()) {
+            if (file.isFile() && inFlight.compareAndSet(false, true)) {
                 BroadcastReceiver.PendingResult pendingResultGoAsync = goAsync();
                 RemoteLabUiKt$$ExternalSyntheticLambda47 remoteLabUiKt$$ExternalSyntheticLambda47 = new RemoteLabUiKt$$ExternalSyntheticLambda47((byte) 3);
                 remoteLabUiKt$$ExternalSyntheticLambda47.f$0 = context;

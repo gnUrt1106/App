@@ -161,16 +161,16 @@ public final class UiText {
         if (StringsKt.contains(str, "snapshot", true) || StringsKt.contains(str, "COW", true)) {
             return ErrorKind.Snapshot;
         }
-        if (StringsKt.contains(str, "Pin dưới", true) || StringsKt.contains(str, "Cần pin", true)) {
+        if (StringsKt.contains(str, "Pin dưới", true) || StringsKt.contains(str, "Cần pin", true) || StringsKt.contains(str, "Battery below", true) || StringsKt.contains(str, "Need battery", true) || StringsKt.contains(str, "battery", true)) {
             return ErrorKind.Battery;
         }
-        if (StringsKt.contains(str, "dung lượng", true) || StringsKt.contains(str, "No space left", true)) {
+        if (StringsKt.contains(str, "dung lượng", true) || StringsKt.contains(str, "No space left", true) || StringsKt.contains(str, "storage", true) || StringsKt.contains(str, "free space", true)) {
             return ErrorKind.Storage;
         }
-        if (StringsKt.contains(str, "Đã hủy chuẩn bị ROM", false)) {
+        if (StringsKt.contains(str, "Đã hủy chuẩn bị ROM", false) || StringsKt.contains(str, "cancelled", true) || StringsKt.contains(str, "canceled", true)) {
             return ErrorKind.Cancelled;
         }
-        return (StringsKt.contains(str, "ZIP", true) || StringsKt.contains(str, "giải nén", true)) ? ErrorKind.Zip : ErrorKind.Generic;
+        return (StringsKt.contains(str, "ZIP", true) || StringsKt.contains(str, "giải nén", true) || StringsKt.contains(str, "extract", true) || StringsKt.contains(str, "unzip", true)) ? ErrorKind.Zip : ErrorKind.Generic;
     }
 
     public final int hashCode() {

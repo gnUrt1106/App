@@ -22195,7 +22195,15 @@ public abstract class UeWorkflowUiKt {
                     Iterator it5 = it4;
                     String str11 = ((UsdtWallet) it4.next()).network;
                     String str12 = str6;
-                    arrayList.add(new Pair(str11, DpKt.stringResource(str11.equals(str6) ? R.string.usdt_network_trc20 : R.string.usdt_network_bep20, composerImpl5)));
+                    String networkLabel;
+                    if (str11.equals("TRC20")) {
+                        networkLabel = DpKt.stringResource(R.string.usdt_network_trc20, composerImpl5);
+                    } else if (str11.equals("BEP20")) {
+                        networkLabel = DpKt.stringResource(R.string.usdt_network_bep20, composerImpl5);
+                    } else {
+                        networkLabel = str11;
+                    }
+                    arrayList.add(new Pair(str11, networkLabel));
                     it4 = it5;
                     str6 = str12;
                 }

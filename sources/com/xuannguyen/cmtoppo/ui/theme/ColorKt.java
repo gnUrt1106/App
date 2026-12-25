@@ -13,6 +13,17 @@ public abstract class ColorKt {
     public static final long CanvasSurface;
     public static final long Danger;
     public static final long DangerContainer;
+    public static final long DarkBrandContainer;
+    public static final long DarkCanvas;
+    public static final long DarkCanvasSurface;
+    public static final long DarkDangerContainer;
+    public static final long DarkInk;
+    public static final long DarkMuted;
+    public static final long DarkOutline;
+    public static final long DarkSeparator;
+    public static final long DarkSuccessContainer;
+    public static final long DarkTrack;
+    public static final long DarkWarningContainer;
     public static final long Ink;
     public static final long Muted;
     public static final long OnBrand;
@@ -33,15 +44,29 @@ public abstract class ColorKt {
         SuccessContainer = androidx.compose.ui.graphics.ColorKt.Color(4293457388L);
         Warning = androidx.compose.ui.graphics.ColorKt.Color(4288305920L);
         WarningContainer = androidx.compose.ui.graphics.ColorKt.Color(4294964448L);
-        Danger = androidx.compose.ui.graphics.ColorKt.Color(4289930782L);
-        DangerContainer = androidx.compose.ui.graphics.ColorKt.Color(BuildConfig.BRAND_CONTAINER_ARGB);
+        // Distinct semantic danger color (#8C1D18) and container (#FFDAD6) separated from Brand (#C8232C / #FDECEC).
+        Danger = androidx.compose.ui.graphics.ColorKt.Color(4287372568L);
+        DangerContainer = androidx.compose.ui.graphics.ColorKt.Color(4294957782L);
         Canvas = androidx.compose.ui.graphics.ColorKt.Color(4294111991L);
         CanvasSurface = androidx.compose.ui.graphics.ColorKt.Color(4294967295L);
-        Separator = androidx.compose.ui.graphics.ColorKt.Color(4293256682L);
-        Outline = androidx.compose.ui.graphics.ColorKt.Color(4291940822L);
+        // WCAG AA/1.4.11 improved contrast tokens for light theme.
+        Separator = androidx.compose.ui.graphics.ColorKt.Color(4291282892L);
+        Outline = androidx.compose.ui.graphics.ColorKt.Color(4287532691L);
         Track = androidx.compose.ui.graphics.ColorKt.Color(4293125096L);
-        Muted = androidx.compose.ui.graphics.ColorKt.Color(4285295728L);
+        Muted = androidx.compose.ui.graphics.ColorKt.Color(4283979868L);
         Ink = androidx.compose.ui.graphics.ColorKt.Color(4280032286L);
-        BrandSoft = androidx.compose.ui.graphics.ColorKt.Color(Color.m352getRedimpl(jColor), Color.m351getGreenimpl(jColor), Color.m349getBlueimpl(jColor), 0.45f, Color.m350getColorSpaceimpl(jColor));
+        BrandSoft = androidx.compose.ui.graphics.ColorKt.Color(Color.m352getRedimpl(jColor), Color.m351getGreenimpl(jColor), Color.m349getBlueimpl(jColor), 0.65f, Color.m350getColorSpaceimpl(jColor));
+        // Dark theme palette tokens ready for CMTOppoTheme darkColorScheme wiring in original Kotlin source.
+        DarkCanvas = androidx.compose.ui.graphics.ColorKt.Color(4279308564L);
+        DarkCanvasSurface = androidx.compose.ui.graphics.ColorKt.Color(4280032286L);
+        DarkInk = androidx.compose.ui.graphics.ColorKt.Color(4294111991L);
+        DarkMuted = androidx.compose.ui.graphics.ColorKt.Color(4289638067L);
+        DarkOutline = androidx.compose.ui.graphics.ColorKt.Color(4285624694L);
+        DarkSeparator = androidx.compose.ui.graphics.ColorKt.Color(4282006074L);
+        DarkTrack = androidx.compose.ui.graphics.ColorKt.Color(4282006074L);
+        DarkBrandContainer = androidx.compose.ui.graphics.ColorKt.Color(4283635224L);
+        DarkDangerContainer = androidx.compose.ui.graphics.ColorKt.Color(4285468428L);
+        DarkSuccessContainer = androidx.compose.ui.graphics.ColorKt.Color(4279516440L);
+        DarkWarningContainer = androidx.compose.ui.graphics.ColorKt.Color(4282791174L);
     }
 }

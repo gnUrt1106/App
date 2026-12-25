@@ -175,14 +175,15 @@ public final class ArtRuntimeMain {
                     JSONObject jSONObject3 = (JSONObject) linkedHashMap.get(strCollect$lambda$19$attr);
                     if (jSONObject3 != null) {
                         String strCollect$lambda$19$attr4 = collect$lambda$19$attr(xmlPullParserNewPullParser, "preinstalledModulePath");
+                        String canonicalPreinstalled = new File(strCollect$lambda$19$attr4).getCanonicalPath();
                         str3 = text;
-                        if (!StringsKt__StringsJVMKt.startsWith(strCollect$lambda$19$attr4, "/system/", false) && !StringsKt__StringsJVMKt.startsWith(strCollect$lambda$19$attr4, "/system_ext/", false) && !StringsKt__StringsJVMKt.startsWith(strCollect$lambda$19$attr4, "/product/", false) && !StringsKt__StringsJVMKt.startsWith(strCollect$lambda$19$attr4, "/vendor/", false)) {
+                        if (!StringsKt__StringsJVMKt.startsWith(canonicalPreinstalled, "/system/", false) && !StringsKt__StringsJVMKt.startsWith(canonicalPreinstalled, "/system_ext/", false) && !StringsKt__StringsJVMKt.startsWith(canonicalPreinstalled, "/product/", false) && !StringsKt__StringsJVMKt.startsWith(canonicalPreinstalled, "/vendor/", false)) {
                             throw new IllegalStateException("CMT_ART_FACTORY_PATH_UNSUPPORTED");
                         }
-                        if (!StringsKt__StringsJVMKt.startsWith(strCollect$lambda$19$attr2, "/dev/block/dm-", false) && !StringsKt__StringsJVMKt.startsWith(strCollect$lambda$19$attr2, "/data/apex/", false) && !strCollect$lambda$19$attr2.equals(strCollect$lambda$19$attr4)) {
+                        if (!StringsKt__StringsJVMKt.startsWith(strCollect$lambda$19$attr2, "/dev/block/dm-", false) && !StringsKt__StringsJVMKt.startsWith(strCollect$lambda$19$attr2, "/data/apex/", false) && !strCollect$lambda$19$attr2.equals(canonicalPreinstalled)) {
                             throw new IllegalStateException("CMT_ART_MODULE_PATH_UNSUPPORTED");
                         }
-                        ZipFile zipFile = new ZipFile(strCollect$lambda$19$attr4);
+                        ZipFile zipFile = new ZipFile(canonicalPreinstalled);
                         try {
                             ZipEntry entry = zipFile.getEntry("apex_pubkey");
                             if (entry == null) {
@@ -439,30 +440,46 @@ public final class ArtRuntimeMain {
         builder.addSpread(strArr);
         Process processStart = new ProcessBuilder((String[]) arrayList.toArray(new String[arrayList.size()])).redirectErrorStream(true).start();
         try {
+            final byte[][] outBuf = new byte[1][];
+            final IOException[] readErr = new IOException[1];
+            Thread drainer = new Thread(new Runnable() {
+                @Override
+                public void run() {
+                    try {
+                        InputStream inputStream = processStart.getInputStream();
+                        try {
+                            outBuf[0] = inputStream.readNBytes(4097);
+                        } finally {
+                            inputStream.close();
+                        }
+                    } catch (IOException e) {
+                        readErr[0] = e;
+                    }
+                }
+            }, "cmt-art-drain");
+            drainer.start();
             if (!processStart.waitFor(10L, TimeUnit.SECONDS)) {
+                processStart.destroyForcibly();
                 throw new IllegalStateException("CMT_ART_JOB_STATE_TIMEOUT");
             }
-            InputStream inputStream = processStart.getInputStream();
             try {
-                byte[] nBytes = inputStream.readNBytes(4097);
-                nBytes.getClass();
-                String str = new String(nBytes, Charsets.UTF_8);
-                inputStream.close();
-                String string = StringsKt.trim(str).toString();
-                if (string.length() > 4096) {
-                    throw new IllegalStateException("Check failed.");
-                }
-                Pair pair = new Pair(Integer.valueOf(processStart.exitValue()), string);
-                processStart.destroyForcibly();
-                return pair;
-            } catch (Throwable th) {
-                try {
-                    throw th;
-                } catch (Throwable th2) {
-                    ResultKt.closeFinally(inputStream, th);
-                    throw th2;
-                }
+                drainer.join(2000L);
+            } catch (InterruptedException unusedJoin) {
+                Thread.currentThread().interrupt();
             }
+            if (readErr[0] != null) {
+                throw readErr[0];
+            }
+            byte[] nBytes = outBuf[0] != null ? outBuf[0] : new byte[0];
+            nBytes.getClass();
+            String str = new String(nBytes, Charsets.UTF_8);
+            String string = StringsKt.trim(str).toString();
+            if (string.length() > 4096) {
+                throw new IllegalStateException("Check failed.");
+            }
+            Pair pair = new Pair(Integer.valueOf(processStart.exitValue()), string);
+            processStart.destroyForcibly();
+            return pair;
         } catch (Throwable th3) {
             processStart.destroyForcibly();
             throw th3;

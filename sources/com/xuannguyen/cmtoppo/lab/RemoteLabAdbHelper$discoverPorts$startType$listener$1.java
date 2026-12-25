@@ -13,6 +13,7 @@ import kotlin.ResultKt;
 /* JADX INFO: loaded from: classes.dex */
 public final class RemoteLabAdbHelper$discoverPorts$startType$listener$1 implements NsdManager.DiscoveryListener {
     public /* synthetic */ ArrayList $callbacks;
+    public /* synthetic */ java.util.concurrent.atomic.AtomicBoolean $closed;
     public /* synthetic */ AtomicReference $connectPort;
     public /* synthetic */ CountDownLatch $done;
     public /* synthetic */ boolean $isPairing;
@@ -47,6 +48,9 @@ public final class RemoteLabAdbHelper$discoverPorts$startType$listener$1 impleme
         VarHandle.storeStoreFence();
         ArrayList arrayList = this.$callbacks;
         synchronized (arrayList) {
+            if (this.$closed != null && this.$closed.get()) {
+                return;
+            }
             arrayList.add(remoteLabAdbHelper$discoverPorts$startType$listener$1$onServiceFound$cb$1);
         }
         try {

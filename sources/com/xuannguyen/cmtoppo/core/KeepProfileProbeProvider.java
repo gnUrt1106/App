@@ -31,13 +31,18 @@ public final class KeepProfileProbeProvider extends ContentProvider {
     public static final Regex HEX64 = new Regex("[a-f0-9]{64}");
 
     public static final void call$safe(File file) {
-        if (Files.isSymbolicLink(file.toPath()) || !(file.isDirectory() || file.mkdirs())) {
+        File parentFile = file.getParentFile();
+        parentFile.getClass();
+        if (Files.isSymbolicLink(parentFile.toPath()) || Files.isSymbolicLink(file.toPath())) {
             Util$$ExternalSyntheticLambda2.m$1("Check failed.");
             return;
         }
-        File parentFile = file.getParentFile();
-        parentFile.getClass();
-        if (Files.isSymbolicLink(parentFile.toPath())) {
+        File grandParent = parentFile.getParentFile();
+        if (grandParent != null && Files.isSymbolicLink(grandParent.toPath())) {
+            Util$$ExternalSyntheticLambda2.m$1("Check failed.");
+            return;
+        }
+        if (!(file.isDirectory() || file.mkdirs()) || Files.isSymbolicLink(parentFile.toPath()) || Files.isSymbolicLink(file.toPath())) {
             Util$$ExternalSyntheticLambda2.m$1("Check failed.");
         }
     }

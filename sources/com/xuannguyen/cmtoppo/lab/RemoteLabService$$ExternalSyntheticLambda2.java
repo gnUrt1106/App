@@ -52,13 +52,13 @@ public final /* synthetic */ class RemoteLabService$$ExternalSyntheticLambda2 im
                     String string2 = remoteLabService.getString(R.string.remote_lab_pair_notif_found, num);
                     string2.getClass();
                     try {
-                        remoteLabService.startForeground(442, remoteLabService.buildPairNotification(num, string2, true), 1073741824);
+                        remoteLabService.startForeground(439, remoteLabService.buildPairNotification(num, string2, true), 1073741824);
                         objCreateFailure = unit;
                     } catch (Throwable th2) {
                         objCreateFailure = ResultKt.createFailure(th2);
                     }
                     if (Result.m691exceptionOrNullimpl(objCreateFailure) != null) {
-                        ((NotificationManager) remoteLabService.getSystemService(NotificationManager.class)).notify(442, remoteLabService.buildPairNotification(num, string2, true));
+                        ((NotificationManager) remoteLabService.getSystemService(NotificationManager.class)).notify(439, remoteLabService.buildPairNotification(num, string2, true));
                     }
                 }
                 return unit;

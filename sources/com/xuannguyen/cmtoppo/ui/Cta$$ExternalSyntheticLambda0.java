@@ -47,6 +47,8 @@ public final /* synthetic */ class Cta$$ExternalSyntheticLambda0 implements Func
                 timeUnit2.getClass();
                 builder.readTimeout = Util.checkDuration(0L, timeUnit2);
                 builder.writeTimeout = Util.checkDuration(30L, timeUnit);
+                builder.followRedirects = false;
+                builder.followSslRedirects = false;
                 return builder.build();
             case 6:
                 return Updater.mutableStateOf$default(null);

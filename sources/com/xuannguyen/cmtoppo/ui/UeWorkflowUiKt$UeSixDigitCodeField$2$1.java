@@ -52,11 +52,13 @@ public final class UeWorkflowUiKt$UeSixDigitCodeField$2$1 extends SuspendLambda 
     public final Object invokeSuspend(Object obj) throws Throwable {
         CoroutineSingletons coroutineSingletons = CoroutineSingletons.COROUTINE_SUSPENDED;
         ResultKt.throwOnFailure(obj);
-        if (this.$enabled) {
+        MutableState mutableState = this.$autoSubmittedCode$delegate;
+        if (!this.$enabled || this.$code.length() < 6) {
+            mutableState.setValue(null);
+        } else {
             String str = this.$code;
             if (str.length() == 6 && this.$autoSubmit) {
                 Map map = UeWorkflowUiKt.VN_CARRIER_VOLTE_SMS_MAP;
-                MutableState mutableState = this.$autoSubmittedCode$delegate;
                 if (!Intrinsics.areEqual((String) mutableState.getValue(), str)) {
                     mutableState.setValue(str);
                     SoftwareKeyboardController softwareKeyboardController = this.$keyboardController;

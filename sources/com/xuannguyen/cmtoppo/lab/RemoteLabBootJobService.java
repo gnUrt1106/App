@@ -54,7 +54,7 @@ public final class RemoteLabBootJobService extends JobService {
     public final void postManualResumeFallbackNotification(String str) {
         try {
             NotificationManager notificationManager = (NotificationManager) getSystemService(NotificationManager.class);
-            notificationManager.createNotificationChannel(new NotificationChannel("remote-lab-ue", getString(R.string.remote_lab_notif_channel_name), 4));
+            notificationManager.createNotificationChannel(new NotificationChannel("remote-lab-ue", getString(R.string.remote_lab_notif_channel_name), 3));
             Notification notificationBuild = new Notification.Builder(this, "remote-lab-ue").setSmallIcon(android.R.drawable.stat_notify_sync).setContentTitle(getString(R.string.remote_lab_notif_boot_waiting_title, str)).setContentText(getString(R.string.remote_lab_notif_boot_waiting_text)).setAutoCancel(true).setContentIntent(PendingIntent.getActivity(this, 441, new Intent(this, (Class<?>) MainActivity.class).addFlags(603979776), 201326592)).addAction(new Notification.Action.Builder((Icon) null, getString(R.string.remote_lab_notif_stop_now), PendingIntent.getService(this, 442, new Intent(this, (Class<?>) RemoteLabService.class).setAction("com.xuannguyen.cmtoppo.lab.STOP"), 201326592)).build()).build();
             notificationBuild.getClass();
             notificationManager.notify(441, notificationBuild);

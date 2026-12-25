@@ -129,6 +129,7 @@ public final /* synthetic */ class RemoteLabUiKt$$ExternalSyntheticLambda47 impl
                     PostbootCompletionReceiver.handlePostbootCheck(context, file);
                     return;
                 } finally {
+                    PostbootCompletionReceiver.clearInFlight();
                     pendingResult.finish();
                 }
             case 4:

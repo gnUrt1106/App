@@ -60,6 +60,10 @@ public final class UeWorkflowUiKt$UeVivoRfLiveLogFeed$1$1 extends SuspendLambda 
                 if (!z) {
                     ResultKt.throwOnFailure(obj);
                     int intValue = scrollState._maxValueState.getIntValue();
+                    int current = scrollState.getValue();
+                    if (intValue - current > 200 && current != 0) {
+                        return unit;
+                    }
                     this.label = true;
                     return ScrollState.animateScrollTo$default(scrollState, intValue, this) == coroutineSingletons ? coroutineSingletons : unit;
                 }
@@ -75,6 +79,10 @@ public final class UeWorkflowUiKt$UeVivoRfLiveLogFeed$1$1 extends SuspendLambda 
                 if (!z2) {
                     ResultKt.throwOnFailure(obj);
                     int intValue2 = scrollState._maxValueState.getIntValue();
+                    int current2 = scrollState.getValue();
+                    if (intValue2 - current2 > 200 && current2 != 0) {
+                        return unit;
+                    }
                     this.label = true;
                     return ScrollState.animateScrollTo$default(scrollState, intValue2, this) == coroutineSingletons2 ? coroutineSingletons2 : unit;
                 }

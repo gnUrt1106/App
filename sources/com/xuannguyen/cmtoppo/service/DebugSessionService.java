@@ -190,9 +190,10 @@ public final class DebugSessionService extends Service {
     @Override // android.app.Service
     public final void onCreate() {
         super.onCreate();
+        boolean isVi = java.util.Locale.getDefault().getLanguage().equals("vi");
         NotificationManager notificationManager = (NotificationManager) getSystemService(NotificationManager.class);
-        notificationManager.createNotificationChannel(new NotificationChannel("debug-progress-ue", "Tiến độ tự động sửa lỗi", 2));
-        notificationManager.createNotificationChannel(new NotificationChannel("debug-ready-ue", "Thông báo bản sửa lỗi sẵn sàng", 4));
+        notificationManager.createNotificationChannel(new NotificationChannel("debug-progress-ue", isVi ? "Tiến độ tự động sửa lỗi" : "Auto-fix progress", 2));
+        notificationManager.createNotificationChannel(new NotificationChannel("debug-ready-ue", isVi ? "Thông báo bản sửa lỗi sẵn sàng" : "Fix ready alerts", 4));
     }
 
     @Override // android.app.Service
@@ -212,6 +213,7 @@ public final class DebugSessionService extends Service {
 
     @Override // android.app.Service
     public final int onStartCommand(Intent intent, int i, int i2) {
+        boolean isVi = java.util.Locale.getDefault().getLanguage().equals("vi");
         DebugSessionView debugSessionView = null;
         byte b = 0;
         if (Intrinsics.areEqual(intent != null ? intent.getAction() : null, "debug_session.stop")) {
@@ -229,24 +231,16 @@ public final class DebugSessionService extends Service {
         Regex regex = DebugSessionHandle.HEX64;
         DebugSessionHandle debugSessionHandleLoad = PayloadDelivery.load(this);
         if (debugSessionHandleLoad == null || dataSyncTimedOut.get()) {
-            if (dataSyncTimedOut.get()) {
-                try {
-                    stopForeground(1);
-                } catch (Throwable th2) {
-                    ResultKt.createFailure(th2);
-                }
-            } else {
-                try {
-                    startForeground(420, buildProgressNotification("", "Đang hoàn tất phiên tự động sửa lỗi…", null), 1);
-                    stopForeground(1);
-                } catch (Throwable th3) {
-                    ResultKt.createFailure(th3);
-                }
+            try {
+                startForeground(420, buildProgressNotification("", isVi ? "Đang hoàn tất phiên tự động sửa lỗi…" : "Finishing auto-fix session…", null), 1);
+                stopForeground(1);
+            } catch (Throwable th2) {
+                ResultKt.createFailure(th2);
             }
             stopSelf(i2);
             return 2;
         }
-        String str = "Đang kết nối hệ thống tự động sửa lỗi…";
+        String str = isVi ? "Đang kết nối hệ thống tự động sửa lỗi…" : "Connecting to auto-fix service…";
         if (!running.compareAndSet(false, true)) {
             try {
                 DebugSessionView liveView = PayloadDelivery.getLiveView();

@@ -804,7 +804,10 @@ public final class KeepUsersMain {
         Object objInvoke2 = null;
         for (int i2 = 0; i2 < 10; i2++) {
             objInvoke2 = method.invoke(objInvoke, "com.devsync.app.keep-profile-probe", Integer.valueOf(i), null, "com.devsync.app.keep-profile-probe");
-            if (objInvoke2 == null && i2 < 9) {
+            if (objInvoke2 != null) {
+                break;
+            }
+            if (i2 < 9) {
                 Thread.sleep(300L);
             }
         }

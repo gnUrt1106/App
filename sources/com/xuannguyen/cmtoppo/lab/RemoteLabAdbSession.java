@@ -26,7 +26,7 @@ public final class RemoteLabAdbSession implements Closeable {
     public final AtomicBoolean closed = new AtomicBoolean(false);
     public final ConcurrentHashMap streams = new ConcurrentHashMap();
     public final ExecutorService openExecutor = Executors.newFixedThreadPool(8);
-    public final ExecutorService readerPool = Executors.newCachedThreadPool();
+    public final ExecutorService readerPool = Executors.newFixedThreadPool(16);
     public final AtomicInteger streamCounter = new AtomicInteger(0);
 
     /* JADX INFO: compiled from: r8-map-id-bd68f3de17494783e19a7fc02ad20e5be58a6c781d4227cdb9555de6a539f13a */

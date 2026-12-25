@@ -2,7 +2,7 @@
 
 Kho lưu trữ này chứa mã nguồn giải dịch, tài nguyên và báo cáo phân tích kỹ thuật của **`CMTOplus-1.1.399-ue.apk`** (lấy từ thư mục Google Drive đã chạy JADX `1.5.6-overproduction.1`).
 
-> Chi tiết phân tích đầy đủ: xem [ANALYSIS.md](./ANALYSIS.md).
+> Chi tiết phân tích đầy đủ: xem [ANALYSIS.md](./ANALYSIS.md). Báo cáo audit & các bản sửa đã áp dụng: xem [AUDIT_REPORT.md](./AUDIT_REPORT.md).
 
 ## Tổng quan nhanh
 

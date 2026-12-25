@@ -737,7 +737,8 @@ public abstract class RemoteLabUiKt {
             }
             TextKt.m246TextNvy7gAk(strStringResource, null, j2, 0L, null, null, 0L, null, 0L, 2, false, 1, 0, ((Typography) composerImpl2.consume(staticProvidableCompositionLocal)).bodySmall, composerImpl2, 384, 24960, 110586);
             composerImpl2.end(true);
-            ButtonKt.TextButton(function0, null, false, null, null, new PaddingValuesImpl(8.0f, 4.0f, 8.0f, 4.0f), lambda$2083947386, composerImpl2, ((i2 >> 6) & 14) | 817889280, 382);
+            ButtonColors bannerTextBtnColors = ButtonDefaults.m215buttonColorsro_MJ88(androidx.compose.ui.graphics.Color.Transparent, j, 0L, 0L, composerImpl2, 12);
+            ButtonKt.TextButton(function0, null, false, null, bannerTextBtnColors, new PaddingValuesImpl(8.0f, 4.0f, 8.0f, 4.0f), lambda$2083947386, composerImpl2, ((i2 >> 6) & 14) | 817889280, 382);
             function1 = function0;
             RoundedCornerShape roundedCornerShape = ShapeKt.ControlShape;
             PaddingValuesImpl paddingValuesImpl = new PaddingValuesImpl(12.0f, 6.0f, 12.0f, 6.0f);
@@ -3513,7 +3514,7 @@ public abstract class RemoteLabUiKt {
         ShellConnection shellConnection = new ShellConnection(context);
         AdbConnection.Builder builder = new AdbConnection.Builder(i);
         builder.mApi = Build.VERSION.SDK_INT;
-        builder.mDeviceName = "CMT Oppo";
+        builder.mDeviceName = "CMTOplus";
         builder.mPrivateKey = shellConnection.privateKey;
         builder.mCertificate = shellConnection.certificate;
         AdbConnection adbConnectionBuild = builder.build();

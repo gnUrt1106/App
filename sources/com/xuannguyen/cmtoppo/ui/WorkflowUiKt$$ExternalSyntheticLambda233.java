@@ -260,7 +260,7 @@ public final /* synthetic */ class WorkflowUiKt$$ExternalSyntheticLambda233 impl
                 ComposerImpl composerImpl2 = (ComposerImpl) composer2;
                 if (composerImpl2.shouldExecute((iIntValue2 & 3) != 2, iIntValue2 & 1)) {
                     Locale locale = ((Configuration) composerImpl2.consume(AndroidCompositionLocals_androidKt.LocalConfiguration)).getLocales().get(0);
-                    boolean zAreEqual = Intrinsics.areEqual(locale != null ? locale.getLanguage() : null, "en");
+                    boolean zAreEqual = !Intrinsics.areEqual(locale != null ? locale.getLanguage() : null, "vi");
                     Modifier modifierM119paddingVpY3zN5 = OffsetKt.m119paddingVpY3zN4(companion, 14.0f, 12.0f);
                     ColumnMeasurePolicy columnMeasurePolicy3 = ColumnKt.columnMeasurePolicy(OffsetKt.m123spacedBy0680j_4(8.0f), Alignment.Companion.Start, composerImpl2, 6);
                     int iHashCode4 = Long.hashCode(composerImpl2.compositeKeyHashCode);

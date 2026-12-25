@@ -123,6 +123,7 @@ public final class ShellBridge extends IShellBridge.Stub {
     private static final String SU = "/data/local/tmp/su";
     private static final String TCP_HASH = "2db40816cc9baf701d0acb7e4c70581bdf1c424b318d41053c7426507246e340";
     private final String apk;
+    private final Object evacuationLock = new Object();
     private String bootDiagnosticPlan;
     private int calls;
     private final Lazy deviceIsVivo$delegate;
@@ -2288,14 +2289,7 @@ public final class ShellBridge extends IShellBridge.Stub {
         if (shellBridge.getRootAttemptPending() || BundleKt.lockHeld(file)) {
             return;
         }
-        try {
-            if (Files.isSymbolicLink(file.toPath())) {
-                return;
-            }
-            Files.deleteIfExists(file.toPath());
-        } catch (Throwable th3) {
-            ResultKt.createFailure(th3);
-        }
+        // Keep the 0-byte lock file inode intact so concurrent flock callers serialize on the same file.
     }
 
     /* JADX INFO: Access modifiers changed from: private */
@@ -7254,7 +7248,7 @@ public final class ShellBridge extends IShellBridge.Stub {
     }
 
     @Override // com.xuannguyen.cmtoppo.core.IShellBridge
-    public synchronized String stageEvacuatedRom(ParcelFileDescriptor parcelFileDescriptor, String str, long j) {
+    public String stageEvacuatedRom(ParcelFileDescriptor parcelFileDescriptor, String str, long j) {
         parcelFileDescriptor.getClass();
         str.getClass();
         Pattern patternCompile = Pattern.compile("[a-f0-9]{64}");
@@ -7262,69 +7256,78 @@ public final class ShellBridge extends IShellBridge.Stub {
         if (!patternCompile.matcher(str).matches() || 1 > j || j >= 68719476737L) {
             throw new IllegalArgumentException("Failed requirement.");
         }
-        File fileEnsureStagingDir = ensureStagingDir("rom");
-        File file = new File(fileEnsureStagingDir, str.concat(".zip"));
-        File file2 = new File(fileEnsureStagingDir, str.concat(".tmp"));
-        file2.delete();
-        MessageDigest messageDigest = MessageDigest.getInstance("SHA-256");
-        ParcelFileDescriptor.AutoCloseInputStream autoCloseInputStream = new ParcelFileDescriptor.AutoCloseInputStream(parcelFileDescriptor);
-        try {
-            FileOutputStream fileOutputStream = new FileOutputStream(file2);
+        synchronized (this.evacuationLock) {
+            File fileEnsureStagingDir = ensureStagingDir("rom");
+            File file = new File(fileEnsureStagingDir, str.concat(".zip"));
+            File file2 = new File(fileEnsureStagingDir, str.concat(".tmp"));
+            file2.delete();
+            boolean committed = false;
             try {
-                byte[] bArr = new byte[1048576];
-                long j2 = 0;
-                do {
-                    int i = autoCloseInputStream.read(bArr);
-                    if (i >= 0) {
-                        messageDigest.update(bArr, 0, i);
-                        fileOutputStream.write(bArr, 0, i);
-                        j2 += (long) i;
-                    } else {
-                        fileOutputStream.getFD().sync();
-                        fileOutputStream.close();
-                        autoCloseInputStream.close();
-                        byte[] bArrDigest = messageDigest.digest();
-                        bArrDigest.getClass();
-                        StringBuilder sb = new StringBuilder();
-                        sb.append((CharSequence) "");
-                        int i2 = 0;
-                        for (byte b : bArrDigest) {
-                            i2++;
-                            if (i2 > 1) {
+                MessageDigest messageDigest = MessageDigest.getInstance("SHA-256");
+                ParcelFileDescriptor.AutoCloseInputStream autoCloseInputStream = new ParcelFileDescriptor.AutoCloseInputStream(parcelFileDescriptor);
+                try {
+                    FileOutputStream fileOutputStream = new FileOutputStream(file2);
+                    try {
+                        byte[] bArr = new byte[1048576];
+                        long j2 = 0;
+                        do {
+                            int i = autoCloseInputStream.read(bArr);
+                            if (i >= 0) {
+                                messageDigest.update(bArr, 0, i);
+                                fileOutputStream.write(bArr, 0, i);
+                                j2 += (long) i;
+                            } else {
+                                fileOutputStream.getFD().sync();
+                                fileOutputStream.close();
+                                autoCloseInputStream.close();
+                                byte[] bArrDigest = messageDigest.digest();
+                                bArrDigest.getClass();
+                                StringBuilder sb = new StringBuilder();
                                 sb.append((CharSequence) "");
+                                int i2 = 0;
+                                for (byte b : bArrDigest) {
+                                    i2++;
+                                    if (i2 > 1) {
+                                        sb.append((CharSequence) "");
+                                    }
+                                    sb.append(stageEvacuatedRom$lambda$406(b));
+                                }
+                                sb.append((CharSequence) "");
+                                String string = sb.toString();
+                                if (j2 != j || !string.equals(str)) {
+                                    throw new IllegalStateException("EVAC_HASH_MISMATCH");
+                                }
+                                Os.chmod(file2.getPath(), 384);
+                                if (!file2.renameTo(file)) {
+                                    throw new IllegalStateException("Check failed.");
+                                }
+                                committed = true;
+                                return "OK";
                             }
-                            sb.append(stageEvacuatedRom$lambda$406(b));
-                        }
-                        sb.append((CharSequence) "");
-                        String string = sb.toString();
-                        if (j2 != j || !string.equals(str)) {
-                            file2.delete();
-                            throw new IllegalStateException("EVAC_HASH_MISMATCH");
-                        }
-                        Os.chmod(file2.getPath(), 384);
-                        if (!file2.renameTo(file)) {
-                            throw new IllegalStateException("Check failed.");
+                        } while (j2 <= j);
+                        throw new IllegalStateException("EVAC_SIZE_EXCEEDED");
+                    } catch (Throwable th) {
+                        try {
+                            throw th;
+                        } catch (Throwable th2) {
+                            ResultKt.closeFinally(fileOutputStream, th);
+                            throw th2;
                         }
                     }
-                } while (j2 <= j);
-                throw new IllegalStateException("EVAC_SIZE_EXCEEDED");
-            } catch (Throwable th) {
-                try {
-                    throw th;
-                } catch (Throwable th2) {
-                    ResultKt.closeFinally(fileOutputStream, th);
-                    throw th2;
+                } catch (Throwable th3) {
+                    try {
+                        throw th3;
+                    } catch (Throwable th4) {
+                        ResultKt.closeFinally(autoCloseInputStream, th3);
+                        throw th4;
+                    }
+                }
+            } finally {
+                if (!committed) {
+                    file2.delete();
                 }
             }
-        } catch (Throwable th3) {
-            try {
-                throw th3;
-            } catch (Throwable th4) {
-                ResultKt.closeFinally(autoCloseInputStream, th3);
-                throw th4;
-            }
         }
-        return "OK";
     }
 
     /* JADX WARN: Code duplicated, block: B:24:0x00a4 A[Catch: all -> 0x002f, TryCatch #0 {, blocks: (B:4:0x000f, B:11:0x0032, B:13:0x0036, B:15:0x003a, B:19:0x0043, B:21:0x004e, B:38:0x016f, B:24:0x00a4, B:26:0x00aa, B:28:0x00b3, B:30:0x00b9, B:32:0x00fd, B:33:0x0126, B:35:0x012f, B:37:0x0145), top: B:43:0x000f }] */
@@ -7478,28 +7481,44 @@ public final class ShellBridge extends IShellBridge.Stub {
                     }
                     outputStream.write(bArr2);
                     outputStream.close();
+                    final byte[][] outBuf = new byte[1][];
+                    final IOException[] readErr = new IOException[1];
+                    Thread drainer = new Thread(new Runnable() {
+                        @Override
+                        public void run() {
+                            try {
+                                InputStream inputStream = processStart.getInputStream();
+                                try {
+                                    outBuf[0] = inputStream.readNBytes(4097);
+                                } finally {
+                                    inputStream.close();
+                                }
+                            } catch (IOException e) {
+                                readErr[0] = e;
+                            }
+                        }
+                    }, "cmt-support-drain");
+                    drainer.start();
                     if (!processStart.waitFor(5L, TimeUnit.SECONDS) || processStart.exitValue() != 0) {
+                        processStart.destroyForcibly();
                         throw new IllegalStateException("Support helper timeout");
                     }
-                    InputStream inputStream = processStart.getInputStream();
                     try {
-                        byte[] nBytes = inputStream.readNBytes(4097);
-                        inputStream.close();
-                        if (nBytes.length > 4096) {
-                            throw new IllegalStateException("Check failed.");
-                        }
-                        String str2 = new String(nBytes, Charsets.UTF_8);
-                        this.supportDecision = ResultKt.parse(str2);
-                        processStart.destroyForcibly();
-                        return str2;
-                    } catch (Throwable th) {
-                        try {
-                            throw th;
-                        } catch (Throwable th2) {
-                            ResultKt.closeFinally(inputStream, th);
-                            throw th2;
-                        }
+                        drainer.join(2000L);
+                    } catch (InterruptedException unusedJoin) {
+                        Thread.currentThread().interrupt();
                     }
+                    if (readErr[0] != null) {
+                        throw readErr[0];
+                    }
+                    byte[] nBytes = outBuf[0] != null ? outBuf[0] : new byte[0];
+                    if (nBytes.length > 4096) {
+                        throw new IllegalStateException("Check failed.");
+                    }
+                    String str2 = new String(nBytes, Charsets.UTF_8);
+                    this.supportDecision = ResultKt.parse(str2);
+                    processStart.destroyForcibly();
+                    return str2;
                 } catch (Throwable th3) {
                     try {
                         throw th3;

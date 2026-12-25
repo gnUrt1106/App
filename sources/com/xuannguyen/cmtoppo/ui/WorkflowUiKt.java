@@ -1769,7 +1769,7 @@ public abstract class WorkflowUiKt {
         int i2 = i | (composerImpl2.changedInstance(workflowState) ? 4 : 2) | (composerImpl2.changed(str) ? 32 : 16) | (composerImpl2.changedInstance(function1) ? PSKKeyManager.MAX_KEY_LENGTH_BYTES : 128) | (composerImpl2.changedInstance(function3) ? 2048 : 1024) | (composerImpl2.changedInstance(function0) ? 16384 : 8192);
         if (composerImpl2.shouldExecute((i2 & 9363) != 9362, i2 & 1)) {
             Modifier.Companion companion = Modifier.Companion.$$INSTANCE;
-            Modifier modifierTestTag = TestTagKt.testTag(SizeKt.fillMaxHeight(SizeKt.fillMaxWidth(companion, 1.0f), 0.9f), "detail_sheet");
+            Modifier modifierTestTag = TestTagKt.testTag(OffsetKt.imePadding(SizeKt.fillMaxHeight(SizeKt.fillMaxWidth(companion, 1.0f), 0.9f)), "detail_sheet");
             ColumnMeasurePolicy columnMeasurePolicy = ColumnKt.columnMeasurePolicy(OffsetKt.Top, Alignment.Companion.Start, composerImpl2, 0);
             int iHashCode = Long.hashCode(composerImpl2.compositeKeyHashCode);
             PersistentCompositionLocalHashMap persistentCompositionLocalHashMapCurrentCompositionLocalScope = composerImpl2.currentCompositionLocalScope();

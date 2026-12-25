@@ -48,6 +48,7 @@ import org.json.JSONObject;
 /* JADX INFO: compiled from: r8-map-id-bd68f3de17494783e19a7fc02ad20e5be58a6c781d4227cdb9555de6a539f13a */
 /* JADX INFO: loaded from: classes.dex */
 public final class RomStagingPipeline {
+    private static final Pattern CONTENT_RANGE_PATTERN = Pattern.compile("bytes (\\d+)-(\\d+)/(\\d+)");
     public volatile boolean aborted;
     public volatile DrawCache activeScheduler;
     public final int connectMs;
@@ -462,7 +463,7 @@ public final class RomStagingPipeline {
                                 }
                                 try {
                                     httpURLConnection2.disconnect();
-                                    Thread.sleep(jFullJitterDelayMs$default);
+                                    download$lambda$18$sleepInterruptible(this, new AtomicReference(null), jFullJitterDelayMs$default);
                                     httpURLConnection2.disconnect();
                                     ConcurrentHashMap.KeySetView keySetView3 = this.open;
                                     keySetView3.getClass();
@@ -483,19 +484,17 @@ public final class RomStagingPipeline {
                             }
                             i = i2;
                             String headerField2 = httpURLConnection3.getHeaderField("Content-Encoding");
-                            if (headerField2 != null && !headerField2.equals("identity")) {
+                            if (headerField2 != null && !headerField2.equalsIgnoreCase("identity")) {
                                 UiText uiTextText2 = UiTextKt.text(R.string.error_download_encoding, new Object[0]);
                                 RomDownload.Rejected rejected2 = new RomDownload.Rejected(uiTextText2.toString());
                                 rejected2.text = uiTextText2;
                                 throw rejected2;
                             }
-                            Pattern patternCompile = Pattern.compile("bytes (\\d+)-(\\d+)/(\\d+)");
-                            patternCompile.getClass();
                             String headerField3 = httpURLConnection3.getHeaderField("Content-Range");
                             if (headerField3 == null) {
                                 headerField3 = "";
                             }
-                            Matcher matcher = patternCompile.matcher(headerField3);
+                            Matcher matcher = CONTENT_RANGE_PATTERN.matcher(headerField3);
                             matcher.getClass();
                             MatcherMatchResult matcherMatchResult = !matcher.matches() ? null : new MatcherMatchResult(matcher, headerField3);
                             if (matcherMatchResult == null) {

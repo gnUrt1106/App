@@ -151,7 +151,11 @@ public final class RomDownloadJobService extends JobService {
             romStagingPipeline.disconnect();
         }
         releaseLocks();
-        return this.control.length() <= 0 && (downloadState = this.state) != null && downloadState.getPending();
+        boolean reschedule = this.control.length() <= 0 && (downloadState = this.state) != null && downloadState.getPending();
+        if (reschedule) {
+            running.set(false);
+        }
+        return reschedule;
     }
 
     public final void onUserControl(String str) {

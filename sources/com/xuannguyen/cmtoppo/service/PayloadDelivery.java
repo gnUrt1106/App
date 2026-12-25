@@ -201,7 +201,7 @@ public abstract class PayloadDelivery {
         } else if (str6.equals("installing")) {
             str2 = zIsVietnameseLocale ? "Bạn có thể khóa màn hình trong lúc chờ. Bước 6 sẽ hỏi trước khi khởi động lại." : "You may lock the screen while waiting. Step 6 will ask before restarting.";
         } else {
-            str2 = zIsVietnameseLocale ? "Cmtopus đang giữ kết nối chạy nền ổn định, không cần chạm màn hình." : "Cmtopus is keeping the session active in the background.";
+            str2 = zIsVietnameseLocale ? "CMTOplus đang giữ kết nối chạy nền ổn định, không cần chạm màn hình." : "CMTOplus is keeping the session active in the background.";
         }
         if (str6.equals("waiting_network")) {
             strM2 = zIsVietnameseLocale ? "Mạng…" : "Wait…";
@@ -1154,7 +1154,12 @@ public abstract class PayloadDelivery {
         if (!StringsKt__StringsJVMKt.startsWith(strTrimEnd, "https://", false)) {
             return new DebugSessionClient$PollResult(null, null);
         }
-        String strM = ObjectListKt$$ExternalSyntheticOutline0.m(strTrimEnd, "/api/cmt/debug-sessions/", debugSessionHandle.id, "/status", "?installation=" + str + "&timeout=" + UnsignedKt.coerceIn(i, 1000, 20000) + (str2.length() > 0 ? ObjectListKt$$ExternalSyntheticOutline0.m("&etag=", URLEncoder.encode(str2, "UTF-8")) : ""));
+        String encodedInst = str;
+        try {
+            encodedInst = URLEncoder.encode(str, "UTF-8");
+        } catch (Exception unusedEnc) {
+        }
+        String strM = ObjectListKt$$ExternalSyntheticOutline0.m(strTrimEnd, "/api/cmt/debug-sessions/", debugSessionHandle.id, "/status", "?installation=" + encodedInst + "&timeout=" + UnsignedKt.coerceIn(i, 1000, 20000) + (str2.length() > 0 ? ObjectListKt$$ExternalSyntheticOutline0.m("&etag=", URLEncoder.encode(str2, "UTF-8")) : ""));
         try {
             OkHttpTransportAdapter okHttpTransportAdapter = CmtHttpTransport.sharedOkHttp;
             HttpTransport httpTransportResolveForUrl$app = CmtHttpTransport.resolveForUrl$app(strM);
@@ -1539,7 +1544,13 @@ public abstract class PayloadDelivery {
                         arrayList.add(ticketUpdate);
                     }
                 } else {
-                    Long lValueOf = jSONObject.isNull("etaAt") ? null : Long.valueOf(Instant.parse(jSONObject.getString("etaAt")).toEpochMilli());
+                    Long lValueOf = null;
+                    if (!jSONObject.isNull("etaAt")) {
+                        try {
+                            lValueOf = Long.valueOf(Instant.parse(jSONObject.getString("etaAt")).toEpochMilli());
+                        } catch (Throwable unusedEta) {
+                        }
+                    }
                     JSONObject jSONObjectOptJSONObject = jSONObject.optJSONObject("autoGuided");
                     if (jSONObjectOptJSONObject != null) {
                         String strOptString2 = jSONObjectOptJSONObject.optString("kind");

@@ -50967,7 +50967,7 @@ public abstract class KitKt {
             } else {
                 composerImpl2.startReplaceGroup(83211246);
                 ComposerImpl composerImpl8 = composerImpl2;
-                TextKt.m246TextNvy7gAk(DpKt.stringResource(R.string.error_generic, composerImpl2), null, ColorKt.Danger, 0L, null, null, 0L, null, 0L, 0, false, 0, 0, null, composerImpl8, 384, 0, 262138);
+                TextKt.m246TextNvy7gAk(workflowState.error, null, ColorKt.Danger, 0L, null, null, 0L, null, 0L, 0, false, 0, 0, null, composerImpl8, 0, 0, 262138);
                 composerImpl3 = composerImpl8;
                 z = false;
             }
@@ -55007,7 +55007,7 @@ public abstract class KitKt {
     public static final void copyText(Context context, String str) {
         context.getClass();
         str.getClass();
-        ((ClipboardManager) context.getSystemService(ClipboardManager.class)).setPrimaryClip(ClipData.newPlainText("CMTOppo", str));
+        ((ClipboardManager) context.getSystemService(ClipboardManager.class)).setPrimaryClip(ClipData.newPlainText("CMTOplus", str));
         Toast.makeText(context, R.string.action_copied, 0).show();
     }
 
@@ -55016,7 +55016,8 @@ public abstract class KitKt {
             j = 0;
         }
         long j2 = j / 60;
-        return j2 >= 60 ? String.format("%dh %02dp", Arrays.copyOf(new Object[]{Long.valueOf(j2 / 60), Long.valueOf(j2 % 60)}, 2)) : String.format("%02d:%02d", Arrays.copyOf(new Object[]{Long.valueOf(j2), Long.valueOf(j % 60)}, 2));
+        String hoursFmt = Locale.getDefault().getLanguage().equals("vi") ? "%dh %02dp" : "%dh %02dm";
+        return j2 >= 60 ? String.format(Locale.ROOT, hoursFmt, Arrays.copyOf(new Object[]{Long.valueOf(j2 / 60), Long.valueOf(j2 % 60)}, 2)) : String.format(Locale.ROOT, "%02d:%02d", Arrays.copyOf(new Object[]{Long.valueOf(j2), Long.valueOf(j % 60)}, 2));
     }
 
     public static final boolean isVivoRfDoctorEligibleTierA(DeviceInfo deviceInfo, RomProfile romProfile) {

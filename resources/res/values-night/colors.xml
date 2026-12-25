@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="notif_badge_text">#8AB4F8</color>
+    <color name="notif_badge_bg">#2E8AB4F8</color>
+</resources>

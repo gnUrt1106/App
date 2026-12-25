@@ -4795,6 +4795,9 @@ public final class SessionStateStore {
             } else {
                 str = null;
             }
+            if (z3 && bArr2.length > 0) {
+                fileCursor.committedOffset = j + length;
+            }
             list = emptyList;
         }
         String str3 = str;

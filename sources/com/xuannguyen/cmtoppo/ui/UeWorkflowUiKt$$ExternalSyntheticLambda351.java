@@ -223,7 +223,7 @@ public final /* synthetic */ class UeWorkflowUiKt$$ExternalSyntheticLambda351 im
                 long j3 = j;
                 String strStringResource = DpKt.stringResource(R.string.usdt_wallet_qr, composerImpl);
                 LayoutNode$Companion$Constructor$1 layoutNode$Companion$Constructor$3 = layoutNode$Companion$Constructor$1;
-                Modifier modifierM39borderxT4_qwU = ImageKt.m39borderxT4_qwU(ImageKt.m38backgroundbw27NRU(SizeKt.m132size3ABfNKs(companion, 112.0f), ColorKt.CanvasSurface, roundedCornerShape), 1.0f, ColorKt.Separator, roundedCornerShape);
+                Modifier modifierM39borderxT4_qwU = ImageKt.m39borderxT4_qwU(ImageKt.m38backgroundbw27NRU(SizeKt.m132size3ABfNKs(companion, 148.0f), ColorKt.CanvasSurface, roundedCornerShape), 1.0f, ColorKt.Separator, roundedCornerShape);
                 boolean zChanged3 = composerImpl.changed(function2) | composerImpl.changedInstance(bitmap) | composerImpl.changed(strStringResource);
                 Object objRememberedValue3 = composerImpl.rememberedValue();
                 Object obj4 = objRememberedValue3;

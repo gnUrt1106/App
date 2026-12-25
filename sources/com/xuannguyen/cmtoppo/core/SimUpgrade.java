@@ -152,6 +152,12 @@ public final class SimUpgrade {
             parentFile.mkdirs();
             File file2 = new File(parentFile, "." + file.getName() + "." + UUID.randomUUID() + ".tmp");
             try {
+                if (file2.createNewFile()) {
+                    try {
+                        Os.chmod(file2.getPath(), 384);
+                    } catch (ErrnoException unusedChmod) {
+                    }
+                }
                 FileOutputStream fileOutputStream = new FileOutputStream(file2);
                 try {
                     fileOutputStream.write(bArr);

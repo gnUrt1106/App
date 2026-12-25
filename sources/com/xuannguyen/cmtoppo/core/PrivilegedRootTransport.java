@@ -3222,18 +3222,18 @@ public final class PrivilegedRootTransport {
         }
         String strConcat = str.concat("/worker.log");
         StringBuilder sb = new StringBuilder();
-        sb.append("if [ -r /proc/self/stat ]; then read _cmt_lpid _ < /proc/self/stat; else _cmt_lpid=$(/system/bin/sh -c 'echo $PPID' 2>/dev/null || echo $$); fi\n_cmt_rdy=\"");
+        sb.append("umask 077\n_cmt_tmpd=$(mktemp -d \"");
         sb.append(path);
-        sb.append("/.cmt_detached_rdy_${_cmt_lpid}\"\n_cmt_wsh=\"");
+        sb.append("/.cmt_detached.XXXXXX\" 2>/dev/null || true)\nif [ -z \"$_cmt_tmpd\" ] || [ ! -d \"$_cmt_tmpd\" ] || [ -L \"$_cmt_tmpd\" ]; then\n  _cmt_tmpd=\"");
         sb.append(path);
-        sb.append("/.cmt_detached_w_${_cmt_lpid}.sh\"\nrm -f \"$_cmt_rdy\" \"$_cmt_wsh\"\n");
+        sb.append("\"\nfi\nif [ -r /proc/self/stat ]; then read _cmt_lpid _ < /proc/self/stat; else _cmt_lpid=$(/system/bin/sh -c 'echo $PPID' 2>/dev/null || echo $$); fi\n_cmt_rdy=\"$_cmt_tmpd/.cmt_detached_rdy_${_cmt_lpid}\"\n_cmt_wsh=\"$_cmt_tmpd/.cmt_detached_w_${_cmt_lpid}.sh\"\ntest ! -L \"$_cmt_rdy\" && test ! -L \"$_cmt_wsh\" || exit 1\nrm -f \"$_cmt_rdy\" \"$_cmt_wsh\"\n");
         Trace.appendCgroupMigrationShell(sb, "$_cmt_lpid", "/proc/mounts");
         sb.append("cat << 'CMT_DETACHED_WORKER_EOF' > \"$_cmt_wsh\"\n");
         sb.append("#!");
         sb.append("/system/bin/sh");
         sb.append('\n');
         sb.append("trap '' HUP\n");
-        sb.append("for _f in /proc/$$/fd/*; do _n=${_f##*/}; case \"$_n\" in [3-9]) eval \"exec ${_n}>&-\" 2>/dev/null || true ;; esac; done\n");
+        sb.append("for _f in /proc/$$/fd/*; do _n=${_f##*/}; case \"$_n\" in ''|*[!0-9]*) ;; *) if [ \"$_n\" -ge 3 ]; then eval \"exec ${_n}>&-\" 2>/dev/null || true; fi ;; esac; done\n");
         sb.append("_wsh=\"$1\"; _rdy=\"$2\"; _core=\"$3\"; _job=\"$4\"; _mnt=\"$5\"; _sh=\"$6\"\n");
         sb.append("rm -f \"$_wsh\" 2>/dev/null || true\n");
         sb.append("if [ -r /proc/self/stat ]; then read _self _ < /proc/self/stat; else _self=$(\"$_sh\" -c 'echo $PPID' 2>/dev/null || echo $$); fi\n");
@@ -3268,11 +3268,14 @@ public final class PrivilegedRootTransport {
         ObjectListKt$$ExternalSyntheticOutline0.m(sb, "while [ ! -s \"$_cmt_rdy\" ] && [ \"$_cmt_i\" -lt 60 ]; do\n", "  if \"", "/system/bin/sleep", "\" 0.05 2>/dev/null; then\n");
         ObjectListKt$$ExternalSyntheticOutline0.m(sb, "    _cmt_i=$((_cmt_i + 1))\n", "  else\n", "    \"", "/system/bin/sleep");
         ObjectListKt$$ExternalSyntheticOutline0.m(sb, "\" 1 2>/dev/null || sleep 1\n", "    _cmt_i=$((_cmt_i + 10))\n", "  fi\n", "done\n");
-        ObjectListKt$$ExternalSyntheticOutline0.m(sb, "if [ ! -s \"$_cmt_rdy\" ]; then\n", "  rm -f \"$_cmt_rdy\" \"$_cmt_wsh\"\n", "  printf '", str3);
-        sb.append("_TIMEOUT\\n' >&2\n");
+        ObjectListKt$$ExternalSyntheticOutline0.m(sb, "if [ ! -s \"$_cmt_rdy\" ]; then\n", "  rm -f \"$_cmt_rdy\" \"$_cmt_wsh\"\n", "  if [ \"$_cmt_tmpd\" != \"", path);
+        ObjectListKt$$ExternalSyntheticOutline0.m(sb, "\" ]; then rmdir \"$_cmt_tmpd\" 2>/dev/null || true; fi\n", "  printf '", str3, "_TIMEOUT\\n' >&2\n");
         sb.append("  exit 1\n");
         sb.append("fi\n");
         sb.append("rm -f \"$_cmt_rdy\" \"$_cmt_wsh\"\n");
+        sb.append("if [ \"$_cmt_tmpd\" != \"");
+        sb.append(path);
+        sb.append("\" ]; then rmdir \"$_cmt_tmpd\" 2>/dev/null || true; fi\n");
         return execute$default(this, sb.toString(), 20L);
     }
 

@@ -206,6 +206,15 @@ public final class RemoteLabService extends Service {
         } catch (Throwable th2) {
             ResultKt.createFailure(th2);
         }
+        try {
+            if (this.wsHttpClient$delegate.isInitialized()) {
+                OkHttpClient client = (OkHttpClient) this.wsHttpClient$delegate.getValue();
+                client.dispatcher.executorService().shutdown();
+                client.connectionPool.evictAll();
+            }
+        } catch (Throwable th3) {
+            ResultKt.createFailure(th3);
+        }
         super.onDestroy();
     }
 
@@ -391,12 +400,12 @@ public final class RemoteLabService extends Service {
                             StateFlowImpl stateFlowImpl4 = _pairFeedback;
                             stateFlowImpl4.getClass();
                             stateFlowImpl4.updateState(null, string8);
-                            ((NotificationManager) getSystemService(NotificationManager.class)).notify(numValueOf != null ? 442 : 439, buildPairNotification(numValueOf, string8, true));
+                            ((NotificationManager) getSystemService(NotificationManager.class)).notify(439, buildPairNotification(numValueOf, string8, true));
                         } else {
                             NotificationManager notificationManager = (NotificationManager) getSystemService(NotificationManager.class);
                             String string9 = getString(R.string.remote_lab_pair_notif_working);
                             string9.getClass();
-                            notificationManager.notify(442, buildPairNotification(numValueOf, string9, false));
+                            notificationManager.notify(439, buildPairNotification(numValueOf, string9, false));
                             ExecutorService executorService2 = this.worker;
                             RemoteLabUiKt$$ExternalSyntheticLambda47 remoteLabUiKt$$ExternalSyntheticLambda47 = new RemoteLabUiKt$$ExternalSyntheticLambda47((byte) 5);
                             remoteLabUiKt$$ExternalSyntheticLambda47.f$0 = this;

@@ -13,9 +13,12 @@ import com.devsync.app.R;
 import com.xuannguyen.cmtoppo.BuildConfig;
 import com.xuannguyen.cmtoppo.service.DebugSessionService$$ExternalSyntheticLambda0;
 import java.io.BufferedReader;
+import java.io.ByteArrayOutputStream;
 import java.io.File;
 import java.io.FileInputStream;
 import java.io.FileOutputStream;
+import java.io.IOException;
+import java.io.InputStream;
 import java.io.InputStreamReader;
 import java.lang.invoke.VarHandle;
 import java.nio.charset.Charset;
@@ -128,7 +131,11 @@ public final class RemoteLabService$createAndroidEnvironment$1 {
         Request requestBuild = builder.build();
         OkHttpClient okHttpClient = (OkHttpClient) remoteLabService.wsHttpClient$delegate.getValue();
         okHttpClient.getClass();
-        Response responseExecute = new RealCall(okHttpClient, requestBuild, false).execute();
+        OkHttpClient.Builder claimClientBuilder = okHttpClient.newBuilder();
+        claimClientBuilder.readTimeout = Util.checkDuration(20L, TimeUnit.SECONDS);
+        claimClientBuilder.followRedirects = false;
+        claimClientBuilder.followSslRedirects = false;
+        Response responseExecute = new RealCall(claimClientBuilder.build(), requestBuild, false).execute();
         int i = responseExecute.code;
         try {
             ResponseBody responseBody = responseExecute.body;
@@ -139,7 +146,23 @@ public final class RemoteLabService$createAndroidEnvironment$1 {
                     if (mediaTypeContentType == null || (charset = mediaTypeContentType.charset(Charsets.UTF_8)) == null) {
                         charset = Charsets.UTF_8;
                     }
-                    string3 = bufferedSourceSource.readString(Util.readBomAsCharset(bufferedSourceSource, charset));
+                    Charset effectiveCharset = Util.readBomAsCharset(bufferedSourceSource, charset);
+                    InputStream claimIn = bufferedSourceSource.inputStream();
+                    ByteArrayOutputStream claimOut = new ByteArrayOutputStream();
+                    byte[] claimBuf = new byte[4096];
+                    int totalRead = 0;
+                    while (true) {
+                        int n = claimIn.read(claimBuf, 0, Math.min(claimBuf.length, 65537 - totalRead));
+                        if (n < 0) {
+                            break;
+                        }
+                        totalRead += n;
+                        if (totalRead > 65536) {
+                            throw new IOException("Response too large");
+                        }
+                        claimOut.write(claimBuf, 0, n);
+                    }
+                    string3 = claimOut.toString(effectiveCharset.name());
                     bufferedSourceSource.close();
                 } catch (Throwable th2) {
                     try {

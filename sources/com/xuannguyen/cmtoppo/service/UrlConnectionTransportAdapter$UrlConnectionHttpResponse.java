@@ -33,7 +33,28 @@ public final class UrlConnectionTransportAdapter$UrlConnectionHttpResponse imple
 
     @Override // java.io.Closeable, java.lang.AutoCloseable
     public final void close() {
-        this.closed.set(true);
+        if (this.closed.compareAndSet(false, true)) {
+            try {
+                if (this.code >= 400) {
+                    InputStream err = this.conn.getErrorStream();
+                    if (err != null) {
+                        err.close();
+                    }
+                } else {
+                    InputStream in = this.conn.getInputStream();
+                    if (in != null) {
+                        in.close();
+                    }
+                }
+            } catch (Throwable th) {
+                ResultKt.createFailure(th);
+            }
+            try {
+                this.conn.disconnect();
+            } catch (Throwable th2) {
+                ResultKt.createFailure(th2);
+            }
+        }
     }
 
     @Override // com.xuannguyen.cmtoppo.service.HttpResponse

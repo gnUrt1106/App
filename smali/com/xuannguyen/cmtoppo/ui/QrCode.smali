@@ -2447,7 +2447,7 @@
     array-length v0, v5
 
     .line 1013
-    add-int v3, v16, v0
+    add-int/lit8 v3, v0, 0x8
 
     .line 1014
     .line 1015
@@ -2533,14 +2533,14 @@
 
     .line 1050
     .line 1051
-    add-int/lit8 v7, v2, 0x2
+    add-int/lit8 v7, v2, 0x4
 
     .line 1052
     .line 1053
     mul-int/2addr v7, v1
 
     .line 1054
-    add-int/lit8 v8, v6, 0x2
+    add-int/lit8 v8, v6, 0x4
 
     .line 1055
     .line 1056

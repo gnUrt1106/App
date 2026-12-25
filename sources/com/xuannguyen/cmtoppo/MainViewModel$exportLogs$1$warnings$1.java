@@ -230,7 +230,9 @@ public final class MainViewModel$exportLogs$1$warnings$1 extends SuspendLambda i
                             nBytes.getClass();
                         }
                         List list = ErrorReport.files;
-                        if (ErrorReport.files.contains(path) || SupportBundle.vivoDiagnosticFiles.contains(path) || (z && SupportBundle.criticalFiles.contains(path))) {
+                        String lowerPath = path.toLowerCase(java.util.Locale.ROOT);
+                        boolean isTextLike = lowerPath.endsWith(".txt") || lowerPath.endsWith(".log") || lowerPath.endsWith(".json") || lowerPath.endsWith(".wire") || lowerPath.endsWith(".prop") || lowerPath.endsWith(".sh") || lowerPath.endsWith(".xml") || lowerPath.endsWith(".conf") || lowerPath.endsWith(".ini");
+                        if (isTextLike || ErrorReport.files.contains(path) || SupportBundle.vivoDiagnosticFiles.contains(path) || (z && SupportBundle.criticalFiles.contains(path))) {
                             Charset charset = Charsets.UTF_8;
                             nBytes = ErrorReport.redact$app(new String(nBytes, charset)).getBytes(charset);
                             nBytes.getClass();

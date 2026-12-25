@@ -239,7 +239,9 @@ public final /* synthetic */ class WorkflowUiKt$$ExternalSyntheticLambda16 imple
                     if (vivoRfOriginVaultCheck.found) {
                         mainViewModel$jobReconciler$1.onLog("VIVO_RF_FAST_VAULT_HIT backupId=" + (vivoNvBackupReceipt != null ? vivoNvBackupReceipt.backupId : null) + " mode=" + str5);
                         String strTake = vivoNvBackupReceipt != null ? StringsKt.take(8, vivoNvBackupReceipt.backupId) : null;
-                        mainViewModel$jobReconciler$1.onVivoRfLiveLog("✓ Đã xác nhận bản sao lưu gốc NVRAM an toàn trên Vault CMT (#" + (strTake == null ? "" : strTake) + ").");
+                        boolean isViLog = java.util.Locale.getDefault().getLanguage().equals("vi");
+                        String idPrefix = strTake == null ? "" : strTake;
+                        mainViewModel$jobReconciler$1.onVivoRfLiveLog(isViLog ? "✓ Đã xác nhận bản sao lưu gốc NVRAM an toàn trên Vault CMT (#" + idPrefix + ")." : "✓ Confirmed original NVRAM backup safe in CMT Vault (#" + idPrefix + ").");
                     }
                     return vivoRfOriginVaultCheck;
                 } catch (Throwable th) {

@@ -63,8 +63,9 @@ public abstract class RemoteLabAdbHelper {
         Set localAddresses = readLocalAddresses();
         ArrayList arrayList = new ArrayList();
         ArrayList arrayList2 = new ArrayList();
-        discoverPorts$startType(arrayList, arrayList2, localAddresses, atomicReference2, atomicReference, countDownLatch, nsdManager, "_adb-tls-connect._tcp.", false);
-        discoverPorts$startType(arrayList, arrayList2, localAddresses, atomicReference2, atomicReference, countDownLatch, nsdManager, "_adb-tls-pairing._tcp.", true);
+        AtomicBoolean closed = new AtomicBoolean(false);
+        discoverPorts$startType(arrayList, arrayList2, closed, localAddresses, atomicReference2, atomicReference, countDownLatch, nsdManager, "_adb-tls-connect._tcp.", false);
+        discoverPorts$startType(arrayList, arrayList2, closed, localAddresses, atomicReference2, atomicReference, countDownLatch, nsdManager, "_adb-tls-pairing._tcp.", true);
         int i = 0;
         try {
             try {
@@ -82,6 +83,7 @@ public abstract class RemoteLabAdbHelper {
                 }
                 synchronized (arrayList2) {
                     try {
+                        closed.set(true);
                         int size2 = arrayList2.size();
                         while (i < size2) {
                             Object obj2 = arrayList2.get(i);
@@ -112,6 +114,7 @@ public abstract class RemoteLabAdbHelper {
                 }
                 synchronized (arrayList2) {
                     try {
+                        closed.set(true);
                         int size4 = arrayList2.size();
                         while (i < size4) {
                             Object obj4 = arrayList2.get(i);
@@ -143,6 +146,7 @@ public abstract class RemoteLabAdbHelper {
             }
             synchronized (arrayList2) {
                 try {
+                    closed.set(true);
                     int size6 = arrayList2.size();
                     while (i < size6) {
                         Object obj5 = arrayList2.get(i);
@@ -162,9 +166,10 @@ public abstract class RemoteLabAdbHelper {
         }
     }
 
-    public static final void discoverPorts$startType(ArrayList arrayList, ArrayList arrayList2, Set set, AtomicReference atomicReference, AtomicReference atomicReference2, CountDownLatch countDownLatch, NsdManager nsdManager, String str, boolean z) {
+    public static final void discoverPorts$startType(ArrayList arrayList, ArrayList arrayList2, AtomicBoolean closed, Set set, AtomicReference atomicReference, AtomicReference atomicReference2, CountDownLatch countDownLatch, NsdManager nsdManager, String str, boolean z) {
         RemoteLabAdbHelper$discoverPorts$startType$listener$1 remoteLabAdbHelper$discoverPorts$startType$listener$1 = new RemoteLabAdbHelper$discoverPorts$startType$listener$1();
         remoteLabAdbHelper$discoverPorts$startType$listener$1.$callbacks = arrayList2;
+        remoteLabAdbHelper$discoverPorts$startType$listener$1.$closed = closed;
         remoteLabAdbHelper$discoverPorts$startType$listener$1.$localAddresses = set;
         remoteLabAdbHelper$discoverPorts$startType$listener$1.$isPairing = z;
         remoteLabAdbHelper$discoverPorts$startType$listener$1.$pairingPort = atomicReference;

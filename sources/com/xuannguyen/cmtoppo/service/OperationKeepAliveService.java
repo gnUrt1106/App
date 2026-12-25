@@ -130,19 +130,11 @@ public final class OperationKeepAliveService extends Service {
                 return 2;
             }
         }
-        if (dataSyncTimedOut.get()) {
-            try {
-                stopForeground(1);
-            } catch (Throwable th3) {
-                ResultKt.createFailure(th3);
-            }
-        } else {
-            try {
-                startForeground(430, PayloadDelivery.buildNotification(this, new OperationSnapshot("preparing", null, 1, false)), 1);
-                stopForeground(1);
-            } catch (Throwable th4) {
-                ResultKt.createFailure(th4);
-            }
+        try {
+            startForeground(430, PayloadDelivery.buildNotification(this, new OperationSnapshot("preparing", null, 1, false)), 1);
+            stopForeground(1);
+        } catch (Throwable th4) {
+            ResultKt.createFailure(th4);
         }
         running.set(false);
         releaseLocks();

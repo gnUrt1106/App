@@ -184,6 +184,7 @@ import com.xuannguyen.cmtoppo.core.WorkerProbeRequest;
 import com.xuannguyen.cmtoppo.core.ZaloAudioMode;
 import com.xuannguyen.cmtoppo.download.DownloadState;
 import com.xuannguyen.cmtoppo.download.RomDownload;
+import com.xuannguyen.cmtoppo.download.RomDownloadJobService;
 import com.xuannguyen.cmtoppo.download.RomDownloadService;
 import com.xuannguyen.cmtoppo.download.RomSource;
 import com.xuannguyen.cmtoppo.download.RomStagingPipeline;
@@ -7249,7 +7250,7 @@ public final class MainViewModel extends AndroidViewModel {
     public final void cancelPreparation() throws JSONException {
         File job;
         if (getDownloadPending()) {
-            if (RomDownloadService.running.get()) {
+            if (RomDownloadService.running.get() || RomDownloadJobService.running.get() || RomDownloadService.dataSyncTimedOut.get()) {
                 Application application = this.app;
                 application.startService(new Intent(application, (Class<?>) RomDownloadService.class).setAction("download.cancel"));
                 return;
@@ -13309,7 +13310,7 @@ public final class MainViewModel extends AndroidViewModel {
                         absolutePath.getClass();
                         String str = profile.hash;
                         str.getClass();
-                        Object objRunBlocking = DelayKt.runBlocking(emptyCoroutineContext, new MainViewModel$checkWorker$1(((MainViewModel$runPrebootFinalizationNow$outcome$1$1) obj).this$0, absolutePath, str, (Continuation) null));
+                        Object objRunBlocking = DelayKt.runBlocking(Dispatchers.IO, new MainViewModel$checkWorker$1(((MainViewModel$runPrebootFinalizationNow$outcome$1$1) obj).this$0, absolutePath, str, (Continuation) null));
                         objRunBlocking.getClass();
                         objCreateFailure2 = new JSONObject((String) objRunBlocking);
                     } catch (Throwable th2) {
@@ -13341,7 +13342,7 @@ public final class MainViewModel extends AndroidViewModel {
                 Object objCreateFailure3 = obj;
                 if (!z4) {
                     try {
-                        Object objRunBlocking2 = DelayKt.runBlocking(emptyCoroutineContext, new MainActivityKt$App$3$1(((MainViewModel$runPrebootFinalizationNow$outcome$1$1) obj).this$0, (Object) keepCompletion$OtaRestoreScope, (Continuation) (z3 ? 1 : 0), (byte) 27));
+                        Object objRunBlocking2 = DelayKt.runBlocking(Dispatchers.IO, new MainActivityKt$App$3$1(((MainViewModel$runPrebootFinalizationNow$outcome$1$1) obj).this$0, (Object) keepCompletion$OtaRestoreScope, (Continuation) (z3 ? 1 : 0), (byte) 27));
                         objRunBlocking2.getClass();
                         objCreateFailure3 = new JSONObject((String) objRunBlocking2);
                     } catch (Throwable th3) {
@@ -15141,7 +15142,13 @@ public final class MainViewModel extends AndroidViewModel {
     public final void startDownloadService(String str) throws JSONException {
         Application application = this.app;
         try {
-            application.startForegroundService(new Intent(application, (Class<?>) RomDownloadService.class).setAction(str));
+            Intent intent = new Intent(application, (Class<?>) RomDownloadService.class).setAction(str);
+            boolean isControl = "download.cancel".equals(str) || "download.pause".equals(str) || "download.allow_metered".equals(str);
+            if (isControl && (RomDownloadJobService.running.get() || RomDownloadService.dataSyncTimedOut.get())) {
+                application.startService(intent);
+            } else {
+                application.startForegroundService(intent);
+            }
         } catch (Exception e) {
             DownloadState downloadState = getDownloadState();
             if (downloadState != null) {

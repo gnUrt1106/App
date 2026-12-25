@@ -528,8 +528,12 @@ public abstract class PrivateTreeBackup {
                                     throw th5;
                                 }
                             }
+                        } else {
+                            return false;
                         }
                     }
+                } else {
+                    return false;
                 }
             }
             return z2;

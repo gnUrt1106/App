@@ -66,19 +66,15 @@ public final class UeWorkflowUiKt$UeActivationCard$11$5$1$4$1$1$1$1 extends Susp
                 ResultKt.throwOnFailure(obj);
                 if (bitmap != null) {
                     KitKt.savePaymentQr(context, bitmap);
-                    return unit;
                 }
-                Util$$ExternalSyntheticLambda2.m$1("Required value was null.");
-                return null;
+                return unit;
             default:
                 CoroutineSingletons coroutineSingletons2 = CoroutineSingletons.COROUTINE_SUSPENDED;
                 ResultKt.throwOnFailure(obj);
                 if (bitmap != null) {
                     KitKt.savePaymentQr(context, bitmap);
-                    return unit;
                 }
-                Util$$ExternalSyntheticLambda2.m$1("Required value was null.");
-                return null;
+                return unit;
         }
     }
 }

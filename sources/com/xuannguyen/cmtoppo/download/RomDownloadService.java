@@ -155,6 +155,14 @@ public final class RomDownloadService extends Service {
             } else if (str.equals("download.cancel") && (romDownloadJobService = RomDownloadJobService.activeInstance) != null) {
                 romDownloadJobService.onUserControl("download.cancel");
             }
+            try {
+                Notification notificationBuild = new Notification.Builder(this, "rom-download-ue").setSmallIcon(android.R.drawable.stat_sys_download).setContentTitle(getString(R.string.download_channel)).setContentText(getString(R.string.download_stopping)).build();
+                notificationBuild.getClass();
+                startForeground(410, notificationBuild, 1);
+                stopForeground(2);
+            } catch (Throwable th0) {
+                ResultKt.createFailure(th0);
+            }
             stopSelf(i2);
             return 2;
         }
@@ -172,6 +180,9 @@ public final class RomDownloadService extends Service {
                 }
             }
             try {
+                Notification notificationBuild2 = new Notification.Builder(this, "rom-download-ue").setSmallIcon(android.R.drawable.stat_sys_download).setContentTitle(getString(R.string.download_channel)).setContentText(getString(R.string.download_stopping)).build();
+                notificationBuild2.getClass();
+                startForeground(410, notificationBuild2, 1);
                 stopForeground(2);
             } catch (Throwable th) {
                 ResultKt.createFailure(th);

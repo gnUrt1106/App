@@ -158,7 +158,13 @@ public final class RemoteLabController {
         if (!StringsKt__StringsJVMKt.startsWith(strConcat2, "/", false)) {
             strConcat2 = "/".concat(strConcat2);
         }
-        String strM = ErrorCode$EnumUnboxingLocalUtility.m(strConcat, strConcat2, "?role=phone&session=", str2);
+        String encodedSession;
+        try {
+            encodedSession = java.net.URLEncoder.encode(str2, "UTF-8");
+        } catch (Exception unusedEnc) {
+            encodedSession = str2;
+        }
+        String strM = ErrorCode$EnumUnboxingLocalUtility.m(strConcat, strConcat2, "?role=phone&session=", encodedSession);
         Request.Builder builder = new Request.Builder((byte) 0);
         builder.url(strM);
         builder.header("Authorization", "Bearer ".concat(remoteLabLease.phoneToken));
@@ -476,6 +482,7 @@ public final class RemoteLabController {
                 i = i2;
             } catch (InterruptedException unused) {
                 Thread.currentThread().interrupt();
+                break;
             }
         }
         if (exc != null) {

@@ -557,10 +557,14 @@ public final class ErrorReport {
         String strReplaceAll2 = patternCompile2.matcher(strReplaceAll).replaceAll("[REDACTED_SECRET]");
         strReplaceAll2.getClass();
         RegexOption regexOption = RegexOption.IGNORE_CASE;
-        Pattern patternCompile3 = Pattern.compile("((?:authorization|token|password|recoverySecret|serial(?:no)?|imei|imsi|iccid)[\"']?\\s*[=:]\\s*[\"']?)[^\\s\"',}]+", UnsignedKt.ensureUnicodeCase(2));
+        Pattern patternCompile3 = Pattern.compile("((?:authorization|token|password|recoverySecret|secret|aesKey(?:Hex)?|cipherKey|apiKey|privateKey|cookie|licenseWire|licenseSig|phoneToken|grantToken|key|serial(?:no)?|imei|imsi|iccid)[\"']?\\s*[=:]\\s*[\"']?)[^\\s\"',}]+", UnsignedKt.ensureUnicodeCase(2));
         patternCompile3.getClass();
         String strReplaceAll3 = patternCompile3.matcher(strReplaceAll2).replaceAll("$1[REDACTED]");
         strReplaceAll3.getClass();
-        return strReplaceAll3;
+        Pattern patternCompile4 = Pattern.compile("((?:aes|cipher|private|secret|token)[_a-z0-9-]*[\"']?\\s*[=:]\\s*[\"']?)[a-fA-F0-9]{64}\\b", UnsignedKt.ensureUnicodeCase(2));
+        patternCompile4.getClass();
+        String strReplaceAll4 = patternCompile4.matcher(strReplaceAll3).replaceAll("$1[REDACTED_HEX64]");
+        strReplaceAll4.getClass();
+        return strReplaceAll4;
     }
 }
